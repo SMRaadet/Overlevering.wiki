@@ -9,11 +9,18 @@ S/M-rådet er studierådet for de studerende der læser Softwareteknologi eller 
 ### Årshjul for S/M-rådet
 Årshjulet er lavet for at give et hurtigt overblik over, hvordan et år i rådet ser ud. Hver af de nævne events er uddybet i det tilhørende link. Årshjulet følger DTU's kalenderår startende i august.
 
-| Måned         | Events         | Kort beskrivelse  |
-| ------------- |----------------|-------------------|
-| September  | right-aligned | $1600 |
-| Oktober    | centered      |   $12 |
-| November   | are neat      |    $1 |
-| November   | are neat      |    $1 |
-| November   | are neat      |    $1 |
-| November   | are neat      |    $1 |
+| Måned      | Events         | Kort beskrivelse  |
+| ---------- |----------------|-------------------|
+| September  | Sensommerfest, Konstituerende rådsmøde |  |
+| Oktober    | Introtur       |   |
+| November   | S/M-pigeaften  |     |
+|            | Forhåndsgodkendelse af KABS og repræsentanter til PF's bestyrelse |   |
+| December   | Julefrokost    |     |
+| Januar     | Visionsseminar |    |
+| Februar    | Endeligt valg til alle PF's organer  |   |
+| Marts      | Hyttetur      |   |
+| April      | Evt. S/M-ØLF  |   |
+| Maj        | Årsfest       |   |
+| Juni       | Compute sommerfest   |  |
+| Juli       | are neat      |     |
+| August     | are neat      |     |
