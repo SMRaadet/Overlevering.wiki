@@ -5,8 +5,8 @@ Skal du oprette en overlevering? Så kan du med fordel benytte denne skabelon ti
 ### Generelt
  * Møder - tips og tricks
  * Ansvarsposter
-### Arrangementer og faste events
 
+### Arrangementer og faste events
 #### Fagligt
  * Studiecafé
  * Sponsorarrangementer
