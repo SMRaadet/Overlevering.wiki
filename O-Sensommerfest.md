@@ -9,19 +9,8 @@
 <beskriv eventet overordnet>
 
 #### Planlægning i styregruppen
-Punkter det er godt for styregruppen at få på plads så hurtigt som muligt:
-* Tid
-* Sted
-* Tilmelding og promovering
-* Folk der kan hjælpe på dagen
 
-#### Booking af lokaler
-Tidligere er nedenstående lokaler benyttet. Skemaet beskriver pros og cons ved alle de forskellige lokationer og prøver at give et overblik over, hvad der er det bedste valg.
-
-| Sted |Kapacitet | Pros | Cons | Rangering (1-5) |
-|------|----------|------|------|-----------------|
-|      |          |      |      |                 |
-|      |          |      |      |                 |
+#### Teltmakkere 
 
 #### Arbejde og hjælp på dagen
 * Beskriv hvad der skal ske på dagen
