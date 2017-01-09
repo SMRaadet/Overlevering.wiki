@@ -16,7 +16,7 @@
 * Beskriv hvad der skal ske på dagen
 
 #### Tips og tricks siden sidst
-* Tilføj gerne noget om samarbejdet med Compute
+* Tilføj gerne noget om samarbejdet med de andre retninger i styregruppen.
 
 ### Økonomi
 #### Budget 
