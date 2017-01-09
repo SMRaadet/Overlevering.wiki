@@ -3,14 +3,27 @@ Overleveringerne indeholder beskrivelse af det pågældende event, et estimat af
 Skal du oprette en overlevering? Så kan du med fordel benytte denne skabelon til at opsætte din side med. Så slipper du selv for at bøvle med DokuWiki. Bare kopier alt fra denne side.
 
 ### Generelt
-
+ * Møder - tips og tricks
+ * Ansvarsposter
 ### Arrangementer og faste events
 
 #### Fagligt
+ * Studiecafé
+ * Sponsorarrangementer
+
 #### Socialt
+ * SMØLF
+ * Sensommerfest
+ * S-M pigeaften
 
 ### Interne events
+* Påskefrokost
 
 ### How-to - step-by-step beskrivelser af procedurer
+*Beskrivelser af procedurer*
+* [Hvordan udformes et budget?](https://drive.google.com/open?id=1Xw64IxGZVcPP4fS2Jh637VomNsVn2wzlE38CGqOIlcY)
 
 ### Skabeloner
+*Nogle af disse findes ogsåpå CampusNet. For at lette tilgængeligheden er de også tilføjet her*
+* [Budget - events](https://drive.google.com/open?id=1yFoZxKfHhop0d-DzAyhnNw7N5P6vQC5NZo5tFqvE_OU)
+* [Tilmeldingsark](https://drive.google.com/open?id=1qVD4vd8ABpyS0ptKZRpJsjl3MIbhlX9YXXFNwl1EV0w)
