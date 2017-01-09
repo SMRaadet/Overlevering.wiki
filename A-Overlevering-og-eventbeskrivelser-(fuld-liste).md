@@ -8,7 +8,7 @@ Skal du oprette en overlevering? Så kan du med fordel benytte denne skabelon ti
 
 ### Arrangementer og faste events
 #### Fagligt
- * [[Studiecafé|o-sm-studiecafe]]
+ * [[Studiecafé|o-sm-studiecafé]]
  * [[Sponsorarrangementer|o-sponsorarrangementer]]
 
 #### Socialt
