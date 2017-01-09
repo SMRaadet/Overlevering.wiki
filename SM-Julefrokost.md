@@ -1,4 +1,3 @@
-## S/M julefrokost
 | Hurtige facts            |      |
 |--------------------------|------| 
 | Størrelse på styregruppe | x personer|
