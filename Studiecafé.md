@@ -1,4 +1,3 @@
-## Studiecafé
 |**Hurtige facts**         |      |
 |--------------------------|------| 
 | Størrelse på styregruppe | x personer|
