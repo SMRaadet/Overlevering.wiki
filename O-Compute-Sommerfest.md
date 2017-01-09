@@ -19,10 +19,11 @@ Tidligere er nedenstående lokaler benyttet. Skemaet beskriver pros og cons ved 
 |      |          |      |      |                 |
 |      |          |      |      |                 |
 
-#### Arbejde på dagen
+#### Arbejde og hjælp på dagen
 * Beskriv hvad der skal ske på dagen
 
 #### Tips og tricks siden sidst
+*Ville være smart med en beskrivelse af kontakt og samarbejde med Compute*
 
 ### Økonomi
 #### Budget 
