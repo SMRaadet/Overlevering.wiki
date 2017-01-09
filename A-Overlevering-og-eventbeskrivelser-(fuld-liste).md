@@ -5,6 +5,7 @@ Skal du oprette en overlevering? Så kan du med fordel benytte denne skabelon ti
 ### Generelt
  * [[Møder - tips og tricks|o-møder]]
  * [Ansvarsposter](https://goo.gl/BQapwp)
+ * [[Visionsseminar|o-visionsseminar]]
 
 ### Arrangementer og faste events
 #### Fagligt
@@ -15,6 +16,9 @@ Skal du oprette en overlevering? Så kan du med fordel benytte denne skabelon ti
  * [[SMØLF|o-SMØLF]]
  * [[Sensommerfest|o-sensommerfest]]
  * [[S/M pigeaften|o-sm-pigeaften]]
+ * [[S/M Hyttetur|o-sm-hyttetur]]
+ * [[S/M Introtur|o-sm-introtur]]
+ * [[S/M julefrokost|o-sm-julefrokost]]
 
 ### Interne events
 * [[Påskefrokost|o-sm-påskefrokost]]
