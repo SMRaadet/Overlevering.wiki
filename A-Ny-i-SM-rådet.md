@@ -19,7 +19,7 @@ S/M-rådet er studierådet for de studerende der læser Softwareteknologi eller 
 | Januar     | Visionsseminar |    |
 | Februar    | Endeligt valg til alle PF's organer  |   |
 | Marts      | [[Hyttetur|o-sm-hyttetur]]      |   |
-|            | [[S/M Påskefrokost|o-sm-paskefrokost]]  |   |
+|            | [[S/M Påskefrokost|o-sm-påskefrokost]]  |   |
 | April      | Evt. S/M-ØLF  |   |
 | Maj        | Årsfest       |   |
 | Juni       | [[Compute sommerfest|o-compute-sommerfest]]   |  |
