@@ -11,18 +11,17 @@ S/M-rådet er studierådet for de studerende der læser Softwareteknologi eller 
 
 | Måned      | Events         | Kort beskrivelse  |
 | ---------- |----------------|-------------------|
-| September  | Sensommerfest, Konstituerende rådsmøde |  |
-| Oktober    | Introtur       |   |
-| November   | S/M-pigeaften  |     |
+| September  | [[Sensommerfest|o-sensommerfest]], Konstituerende rådsmøde |  |
+| Oktober    | [[Introtur|o-sm-introtur]]       |   |
+| November   | [[S/M-pigeaften|o-sm-pigeaften]]  |     |
 |            | Forhåndsgodkendelse af KABS og repræsentanter til PF's bestyrelse |   |
-| December   | Julefrokost    |     |
+| December   | [[Julefrokost|o-sm-julefrokost]]    |     |
 | Januar     | Visionsseminar |    |
 | Februar    | Endeligt valg til alle PF's organer  |   |
-| Marts      | Hyttetur      |   |
+| Marts      | [[Hyttetur|o-sm-hyttetur]]      |   |
+|            | [[S/M Påskefrokost|o-sm-paskefrokost]]  |   |
 | April      | Evt. S/M-ØLF  |   |
 | Maj        | Årsfest       |   |
-| Juni       | Compute sommerfest   |  |
-| Juli       | are neat      |     |
-| August     | are neat      |     |
-
-[se mere om overlevering](#Overlevering-og-eventbeskrivelser-(fuld-liste))
+| Juni       | [[Compute sommerfest|o-compute-sommerfest]]   |  |
+| Juli       |               |     |
+| August     |               |     |
