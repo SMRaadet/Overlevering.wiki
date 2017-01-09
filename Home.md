@@ -1,1 +1,1 @@
-Velkommen til S/M-rådets overleveringswiki!
+# Velkommen til S/M-rådets overleveringswiki!
