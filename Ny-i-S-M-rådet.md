@@ -24,3 +24,5 @@ S/M-rådet er studierådet for de studerende der læser Softwareteknologi eller 
 | Juni       | Compute sommerfest   |  |
 | Juli       | are neat      |     |
 | August     | are neat      |     |
+
+[se mere om overlevering](#overlevering-og-faste-events)
