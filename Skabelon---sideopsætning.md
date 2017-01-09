@@ -1,13 +1,13 @@
 ## Overleveringsskabelon
-For at gøre det nemmest muligt for dig, som vil hjælpe med at give information videre til de næste årgange af rådsmedlemmer, har vi her klargjort den kode du skal benytte for at oprette en ny overleveringsskabelon.
+For at gøre det nemmest muligt for dig, som vil hjælpe med at give information videre til de næste årgange af rådsmedlemmer, har vi her klargjort den kode du skal benytte for at oprette en ny overleveringsskabelon. Hvis dele af skabelonen ikke matcher dit event, skal du/I være mere end velkomne til at ændre i jeres egen kopi.
 
-### Jeg har ikke arbejdet med wiki-sider før, jeg er stadig lost ===
+### Jeg har ikke arbejdet med wiki-sider før, jeg er stadig lost
   * Tjek denne side ud, her burde stå alt du skal vide - [How-to Markdown](https://guides.github.com/features/mastering-markdown/)
   * Kopiér al teksten nedenfor
   * Indsæt Markdown på ny side ved at trykke "New Page" i øverste højre hjørne
 
 ``` 
-##<arrangementnavn> 
+##<Arrangementnavn> 
 |**Hurtige facts**         |      |
 |--------------------------|------| 
 | Størrelse på styregruppe | x personer|
@@ -31,7 +31,7 @@ Tidligere er nedenstående lokaler benyttet. Skemaet beskriver pros og cons ved 
 
 #### Arbejde på dagen
 * Beskriv hvad der skal ske på dagen
-----
+
 #### Tips og tricks siden sidst
 
 ### Økonomi
@@ -44,5 +44,4 @@ Tidligere er nedenstående lokaler benyttet. Skemaet beskriver pros og cons ved 
 * 2016
 * 2015
 * 2014
-
-    
+```
