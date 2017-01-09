@@ -9,4 +9,11 @@ S/M-rådet er studierådet for de studerende der læser Softwareteknologi eller 
 ### Årshjul for S/M-rådet
 Årshjulet er lavet for at give et hurtigt overblik over, hvordan et år i rådet ser ud. Hver af de nævne events er uddybet i det tilhørende link. Årshjulet følger DTU's kalenderår startende i august.
 
-<mangler tabel>
+| Måned         | Events         | Kort beskrivelse  |
+| ------------- |----------------|-------------------|
+| September  | right-aligned | $1600 |
+| Oktober    | centered      |   $12 |
+| November   | are neat      |    $1 |
+| November   | are neat      |    $1 |
+| November   | are neat      |    $1 |
+| November   | are neat      |    $1 |
