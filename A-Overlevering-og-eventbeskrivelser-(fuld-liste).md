@@ -3,21 +3,21 @@ Overleveringerne indeholder beskrivelse af det pågældende event, et estimat af
 Skal du oprette en overlevering? Så kan du med fordel benytte denne skabelon til at opsætte din side med. Så slipper du selv for at bøvle med DokuWiki. Bare kopier alt fra denne side.
 
 ### Generelt
- * Møder - tips og tricks
- * Ansvarsposter
+ * [[Møder - tips og tricks|o-møder]]
+ * [Ansvarsposter](https://goo.gl/BQapwp)
 
 ### Arrangementer og faste events
 #### Fagligt
- * Studiecafé
- * Sponsorarrangementer
+ * [[Studiecafé|o-sm-studiecafe]]
+ * [[Sponsorarrangementer|o-sponsorarrangementer]]
 
 #### Socialt
- * SMØLF
- * Sensommerfest
- * S-M pigeaften
+ * [[SMØLF|o-SMØLF]]
+ * [[Sensommerfest|o-sensommerfest]]
+ * [[S/M pigeaften|o-sm-pigeaften]]
 
 ### Interne events
-* Påskefrokost
+* [[Påskefrokost|o-sm-påskefrokost]]
 
 ### How-to - step-by-step beskrivelser af procedurer
 *Beskrivelser af procedurer*
