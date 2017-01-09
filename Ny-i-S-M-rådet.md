@@ -7,7 +7,7 @@ S/M-rådet er studierådet for de studerende der læser Softwareteknologi eller 
   * Du kan læse mere om studierådet [her](https://goo.gl/EhpNg2)
 
 ### Årshjul for S/M-rådet
-Årshjulet er lavet for at give et hurtigt overblik over, hvordan et år i rådet ser ud. Hver af de nævne events er uddybet i det tilhørende link. Årshjulet følger DTU's kalenderår startende i august.
+Årshjulet er lavet for at give et hurtigt overblik over, hvordan et år i rådet ser ud. Hver af de nævnte events er uddybet i det tilhørende link. Årshjulet følger DTU's kalenderår startende i august.
 
 | Måned      | Events         | Kort beskrivelse  |
 | ---------- |----------------|-------------------|
