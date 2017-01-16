@@ -1,9 +1,9 @@
 |**Hurtige facts**         |      |
 |--------------------------|------| 
-| Størrelse på styregruppe | 3-7 personer |
+| Størrelse på styregruppe | 4-7 personer |
 | Tidspunkt for event      | Marts / April |
 | Varighed                 | Fre-søn  |
-| Antal personer           | ~60  |
+| Antal personer           | ~68  |
 
 ### Kort beskrivelse 
 En introtur for S/M'ere.
@@ -18,13 +18,16 @@ Punkter det er godt for styregruppen at få på plads så hurtigt som muligt:
 #### Booking af hytte
 Tidligere er nedenstående lokaler benyttet. Skemaet beskriver pros og cons ved alle de forskellige lokationer og prøver at give et overblik over, hvad der er det bedste valg.
 
-| Sted         | Kapacitet |  Pros     | Cons           | Rangering (1-5) |
-|--------------|-----------|-----------|----------------|-----------------|
-| Klintehytten |           | Ok lækker | Dårlig køkken  | 4?              |
-|              |           |           |                |                 |
+| Sted         | Kapacitet            |  Pros     | Cons           | Rangering (1-5) |
+|--------------|----------------------|-----------|----------------|-----------------|
+| Klintehytten | 75(max), 65 anbefalet | Ok lækker | Dårlig køkken  | 4?              |
+|              |                      |           |                |                 |
 
 #### Arbejde på turen
-* Beskriv hvad der skal ske på turen
+ * Beskriv hvad der skal ske på turen
+ * Send en invitation
+    - I 2016 sendte vi denne: https://docs.google.com/document/d/1yq_DENbG66gAMNMSpIuEr0patloJpDMi8qODfUCIJXE/edit
+ * mere?
 
 #### Tips og tricks siden sidst
 
