@@ -1,8 +1,8 @@
 ![NerdsInSkirts](https://thecuriouscaseofcarly.files.wordpress.com/2015/02/sexandthecitytvshowobsessedwithelodieelleyeahfashioncarriesamanthacharlottemirandacocktailsgirlsnightinelleyeahelodierussoblogblogger.jpg#center)
 
-|**Hurtige facts**         |      |
-|--------------------------|------| 
-| Størrelse på styregruppe | 3-5 personer|
+|**Hurtige facts**         |              |
+|--------------------------|--------------| 
+| Størrelse på styregruppe | 3-5 personer |
 | Tidspunkt for event      | Inden S/M-julefrokost, gerne i november|
 | Anbefalede lokaler       | Willy's vandhuld (WDK), Festlokaler på Andelskollegiet |
 | Varighed                 | 17:30-22:00, ca. 5 timer |
@@ -44,6 +44,10 @@ Punkter det er godt for styregruppen at få på plads så hurtigt som muligt:
 I 2016 blev der lavet et Google Forms ansøgningsskema. Dette fungerede rigtig godt. Det kræver dog at man er ude i god tid, da det tager tid at udforme, holde ansøgningen åben og vælge kokkene.
 
 ##### Gode råd fra kokkeholdet
+Pigerne spiste meget og hurtigt. Vi lavede hokkaidosuppe til forret, sushi og rispapirruller til hovedret og kage/muffins til dessert - det var meget lækkert, men tog lang tid (startede ca kl 14).
+
+Vi planlagde at winge drinks i baren (Strawberry Daiquiri, Mojitos og Gin&Lime) - det fungerede ikke så godt.
+Køleskabet i Willy's vandhuld nåede ikke at fryse alle isterninger, så lav gerne isterninger dagen før og overvej drinks der kan laves i store mængder på forhånd.
 
 #### Booking af lokaler
 Tidligere er nedenstående lokaler benyttet. Skemaet beskriver pros og cons ved alle de forskellige lokationer og prøver at give et overblik over, hvad der er det bedste valg.
