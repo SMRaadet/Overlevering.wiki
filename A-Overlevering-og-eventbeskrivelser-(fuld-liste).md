@@ -32,7 +32,7 @@ Til alle events hvor økonomien styres af S/M-rådet er det vigtig at kunne doku
 
 ### How-to - step-by-step beskrivelser af procedurer
 *Beskrivelser af procedurer*
-* [Hvordan udformes et budget?](https://drive.google.com/open?id=1Xw64IxGZVcPP4fS2Jh637VomNsVn2wzlE38CGqOIlcY)
+* [Hvordan udformes et budget?](https://github.com/SMRaadet/Overlevering/blob/master/How-to%20budget%20og%20regnskab%20-%20S%252FM-r%C3%A5det%202017.pdf)
 
 ### Skabeloner
 *Nogle af disse findes ogsåpå CampusNet. For at lette tilgængeligheden er de også tilføjet her*
