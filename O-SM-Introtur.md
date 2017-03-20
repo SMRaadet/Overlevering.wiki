@@ -37,12 +37,13 @@ Tidligere er nedenstående lokaler benyttet. Skemaet beskriver pros og cons ved 
 * 2014
 
 ### Økonomi
+*ALLE UDLÆG I FORBINDELSE MED DENNE TUR SKAL DOKUMENTERES MED KVITTERINGER!* Udlæg der ikke kan understøttes med en kvittering vil ikke blive godkendt!
 #### Budget 
 * 2016
 * 2015
 * 2014
 
 #### Regnskab 
-* 2016
+* [2016 - mangler kvitteringer](https://drive.google.com/open?id=0B0i5YWgFdLkQWFlCYWt5VW5lLWc)
 * 2015
 * 2014
