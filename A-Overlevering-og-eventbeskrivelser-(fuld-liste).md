@@ -4,7 +4,13 @@ Skal du oprette en overlevering? Så kan du med fordel benytte denne skabelon ti
 
 ### Generelt
  * [[Møder - tips og tricks|o-møder]]
- * [Ansvarsposter](https://goo.gl/BQapwp)
+ * Ansvarsposter - [hurtigt overblik](https://goo.gl/BQapwp)
+   * [[Formandsposten|o-formand]]
+   * [[Økonomiansvarlig|o-okonomi]]
+   * [[FR-repræsentanter|o-FR]]
+   * [[Socialudvalgsrepræsentanter|o-social]]
+   * [[Institutstudienævnet (ISN)|o-isn]]
+   * [[Fagligudvalget|o-faglig]]
  * [[Visionsseminar|o-visionsseminar]]
 
 ### Arrangementer og faste events
