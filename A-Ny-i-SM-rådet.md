@@ -3,8 +3,9 @@ S/M-rådet er studierådet for de studerende der læser Softwareteknologi eller 
 
 ### Ansvarsposter i et studieråd
 
-  * Alle ansvarsposter i studierådet er pr. 2016 beskrevet i [følgende dokument](https://goo.gl/BQapwp)
-  * Du kan læse mere om studierådet [her](https://goo.gl/EhpNg2)
+  * Alle ansvarsposter i studierådet er pr. 2016 beskrevet i [følgende dokument](https://goo.gl/BQapwp).
+  * Du kan læse mere om studierådet, som beskrevet af PF, [her](https://goo.gl/EhpNg2).
+  * Eller du kan se hvordan S/M gør det under [[overleveringer|A-Overlevering-og-eventbeskrivelser-(fuld-liste)]].
 
 ### Årshjul for S/M-rådet
 Årshjulet er lavet for at give et hurtigt overblik over, hvordan et år i rådet ser ud. Hver af de nævnte events er uddybet i det tilhørende link. Årshjulet følger DTU's kalenderår startende i august.
