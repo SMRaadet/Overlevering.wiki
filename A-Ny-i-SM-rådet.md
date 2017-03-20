@@ -3,7 +3,7 @@ S/M-rådet er studierådet for de studerende der læser Softwareteknologi eller 
 
 ### Ansvarsposter i et studieråd
 
-  * Alle ansvarsposter i studierådet er pr. 2016 beskrevet i [følgende dokument](https://goo.gl/BQapwp).
+  * Alle ansvarsposter i studierådet er pr. 2016 beskrevet i [følgende dokument](https://github.com/SMRaadet/Overlevering/blob/master/AnsvarsposterSMstudieraadet.pdf).
   * Du kan læse mere om studierådet, som beskrevet af PF, [her](https://goo.gl/EhpNg2).
   * Eller du kan se hvordan S/M gør det under [[overleveringer|A-Overlevering-og-eventbeskrivelser-(fuld-liste)]].
 
