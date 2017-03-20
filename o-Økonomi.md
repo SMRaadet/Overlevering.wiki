@@ -1,14 +1,41 @@
+## Generelt
 **Ansvarlig:** Henriette Steenhoff, s134869
 
 *Der er for denne post én hovedansvarlig og én suppleant*
 
 
-**Beskrivelse** (fra [PDF](https://docs.google.com/document/d/129MLGhefmV7vucngyFWKLpqv-dp2p3Hj-4cA1Fh3CIU/edit))
+### Beskrivelse (fra [PDF](https://docs.google.com/document/d/129MLGhefmV7vucngyFWKLpqv-dp2p3Hj-4cA1Fh3CIU/edit))
 Som økonomiansvarlig står du for at godkende alle udlæg og budgetter i rådsregi. Du vejleder rådsformændene om hvor rådet står økonomisk og hvorvidt det kan lade sig gøre at bruge penge på rådets forskellige arrangementer. Som økonomiansvarlig er det en god idé at have basic Excel-viden, kunne lide at rode med tal og budgettere for året. Det er dig der står for at udlæg og fakturaer fra forskellige arrangementer bliver tilbagebetalt.
 
-**Værd at vide som Økonoiansvarlig generelt**
+### Om posten
+#### Værd at vide som Økonomiansvarlig generelt
 Læs: [Håndbog for økonomiansvarlige i studieråd](https://drive.google.com/open?id=0B8u1kihaNmAzUDVqR0VIaFBBRHc)
 
 *Husk at opdatere denne, hvis der er udkommet en ny version - erstat versionen i Drive*
 
-**Værd at vide som Økonomiansvarlig i S/M-rådet**
+#### Værd at vide som Økonomiansvarlig i S/M-rådet
+
+### Strukturen i dag
+*Opdater hvis der kommer ændringer til processen.*
+
+Vi har en regel om, at man senest en måned inden et arrangement skal fremlægge et budget. Her redegør man kort for de udlæg der er i forbindelse med arrangementet og de resterende medlemmer af rådet får mulighed for at udfordre budgettet og stille kritiske spørgsmål. Er det et af vore "kærnearrangementer" som vi sætter fokus på (ifm, faglighed eller socialt) laver vi, fordi vi har så pæn en økonomi gerne en underskudsdækning -- dette er også nemt at få gjort, da vi i god tid kan se, hvordan økonomien ser ud. 
+
+I vores råd har vi 2 konti, "S/M-intern" og "S/M PF" samt en pengekasse til kontanter
+ "S/M-intern"-kontoen, bruges til at tilbagebetale for udlæg til rådsmøder - så der ikke er ngoen der skal gå længe med et udlæg. Hvad der bliver overført til og fra denne konto angives i et Excel-ark
+"S/M PF"-kontoen er den vi får et udtræk over fra dig - her linker jeg til de udtræk jeg får i det samme Excel-ark som intern-konto-oversigten findes i, så formændene altid kan orientere sig.
+"Pengekassen" - indeholder et mindre kontantbeløb som benyttes til betaling af billetter, veksel etc. Beløbet, samt seneste person kassen har været udlånt til står i det samme Excel-ark som nævnt ovenover. 
+
+For at gøre det nemt for mine rådsformænd at holde et overblik, har jeg givet dem adgang dette Excel-ark som ligger online. Dette betyder at de altid kan orientere sig her omkring den økonomiske situation (billeder nedenunder).
+Her er der datoer for hvornår arket sidst er blevet opdateret og der er mulighed for at vælge kun at se oversigten (nederste billede), hvis man ikke vil gå i detaljer med de enkelte udlæg. 
+
+Opstår der store udlæg informeres rådsformændene idet du finder ud af det.
+
+For at holde styr på kvitteringer og fakturaer er der oprettet individuelle mapper. Mapperne har undermapper med årstal og arrangement, hvilket gør det nemt at finde tilbage til.
+
+![Oversigt-PF](https://drive.google.com/open?id=0B0i5YWgFdLkQTjlWZjNxSUhoS1hDRU5zbUpib28xWDBsSzBr)
+
+![Oversigt-Intern](https://drive.google.com/open?id=0B0i5YWgFdLkQYkJwbXJaN1MtQWZ4RTl2S0hBUTEwMkNreHcw)
+
+![Pengekassen](https://drive.google.com/open?id=0B0i5YWgFdLkQVlJleE0wQzEyN0tTbnZwVHpRdVV6d24xV0tN)
+
+![Kontobalance - alle konti](https://drive.google.com/open?id=0B0i5YWgFdLkQM3lTRFpXYmNwVGNrY2Z3NVpnX0lsMkc0NVRj)
