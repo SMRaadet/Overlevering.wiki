@@ -3,3 +3,19 @@
 * Hvis du har brug for hjælp til opsætning af noget i Markdown så kig [her](https://guides.github.com/features/mastering-markdown/)
 
 <img src="https://github.com/SMRaadet/Overlevering/blob/master/SM%20logo.jpg" width="500" height="350" />
+
+**Kommende rådsmøder**
+
+28. Marts
+
+3. maj
+
+13. juni
+
+2. Oktober 
+
+30. November
+
+10. Januar 2018
+
+30. Januar 2018
