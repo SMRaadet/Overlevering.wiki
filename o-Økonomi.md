@@ -9,7 +9,8 @@ Som økonomiansvarlig står du for at godkende alle udlæg og budgetter i rådsr
 
 ### Strukturen i dag
 #### Værd at vide som Økonomiansvarlig generelt
-Læs: [Håndbog for økonomiansvarlige i studieråd](https://drive.google.com/open?id=0B8u1kihaNmAzUDVqR0VIaFBBRHc)
+* Læs: [Håndbog for økonomiansvarlige i studieråd](https://drive.google.com/open?id=0B8u1kihaNmAzUDVqR0VIaFBBRHc)
+* Læs: [how-to-budget-og-regnskab](https://docs.google.com/document/d/1Xw64IxGZVcPP4fS2Jh637VomNsVn2wzlE38CGqOIlcY/edit) (og mind rådsmedlemmerne om processen)
 
 *Husk at opdatere denne, hvis der er udkommet en ny version - erstat versionen i Drive*
 
@@ -20,7 +21,7 @@ Læs: [Håndbog for økonomiansvarlige i studieråd](https://drive.google.com/op
 * Holde styr på udlæg i S/M-regi
 * Tilbagebetale for _dokumenterede_ udlæg
 * Indkræve fakturaer og sponsorater ifm. alle arrangementer der involverer eksterne parter
-* Tjekke op på, at alle arrangementer udarbejder både et _budget_ *inden* og et _regnskab_ **efter** et arrangmement.
+* Tjekke op på, at alle arrangementer udarbejder både et _budget_ *inden* og et _regnskab_ **efter** et arrangmement -- og at det der står passer med virkeligheden!
 
 Vi har en regel om, at man senest en måned inden et arrangement skal fremlægge et budget. Her redegør man kort for de udlæg der er i forbindelse med arrangementet og de resterende medlemmer af rådet får mulighed for at udfordre budgettet og stille kritiske spørgsmål. Er det et af vore "kærnearrangementer" som vi sætter fokus på (ifm, faglighed eller socialt) laver vi, fordi vi har så pæn en økonomi gerne en underskudsdækning -- dette er også nemt at få gjort, da vi i god tid kan se, hvordan økonomien ser ud. 
 
