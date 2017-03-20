@@ -6,15 +6,15 @@
 
 **Kommende rådsmøder**
 
-* 28. Marts
-* 3. Maj
-* 13. Juni
+* Tir 28. Marts
+* Ons 3. Maj
+* Tir 13. Juni
 
 _Sommerferie_
 
-* 13. September
-* 2. Oktober 
-* 30. Oktober
-* 28. November
-* 10. Januar 2018
-* 30. Januar 2018
+* Ons 13. September
+* Man 2. Oktober 
+* Man 30. Oktober
+* Tir 28. November
+* Ons 10. Januar 2018
+* Tir 30. Januar 2018
