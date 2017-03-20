@@ -16,19 +16,29 @@ Læs: [Håndbog for økonomiansvarlige i studieråd](https://drive.google.com/op
 #### Værd at vide som Økonomiansvarlig i S/M-rådet
 *Opdater hvis der kommer ændringer til processen.*
 
+**Dine opgaver**
+* Holde styr på udlæg i S/M-regi
+* Tilbagebetale for _dokumenterede_ udlæg
+* Indkræve fakturaer og sponsorater ifm. alle arrangementer der involverer eksterne parter
+* Tjekke op på, at alle arrangementer udarbejder både et _budget_ *inden* og et _regnskab_ **efter** et arrangmement.
+
 Vi har en regel om, at man senest en måned inden et arrangement skal fremlægge et budget. Her redegør man kort for de udlæg der er i forbindelse med arrangementet og de resterende medlemmer af rådet får mulighed for at udfordre budgettet og stille kritiske spørgsmål. Er det et af vore "kærnearrangementer" som vi sætter fokus på (ifm, faglighed eller socialt) laver vi, fordi vi har så pæn en økonomi gerne en underskudsdækning -- dette er også nemt at få gjort, da vi i god tid kan se, hvordan økonomien ser ud. 
 
-I vores råd har vi 2 konti, "S/M-intern" og "S/M PF" samt en pengekasse til kontanter
- "S/M-intern"-kontoen, bruges til at tilbagebetale for udlæg til rådsmøder - så der ikke er ngoen der skal gå længe med et udlæg. Hvad der bliver overført til og fra denne konto angives i et Excel-ark
-"S/M PF"-kontoen er den vi får et udtræk over fra dig - her linker jeg til de udtræk jeg får i det samme Excel-ark som intern-konto-oversigten findes i, så formændene altid kan orientere sig.
-"Pengekassen" - indeholder et mindre kontantbeløb som benyttes til betaling af billetter, veksel etc. Beløbet, samt seneste person kassen har været udlånt til står i det samme Excel-ark som nævnt ovenover. 
 
-For at gøre det nemt for mine rådsformænd at holde et overblik, har jeg givet dem adgang dette Excel-ark som ligger online. Dette betyder at de altid kan orientere sig her omkring den økonomiske situation (billeder nedenunder).
+
+**Hvordan holde styr på økonomien?**
+
+I vores råd har vi 2 konti, **"S/M-intern"** og **"S/M PF"** samt en **pengekasse** til kontanter
+* **"S/M-intern"**-kontoen, bruges til at tilbagebetale for udlæg til rådsmøder - så der ikke er ngoen der skal gå længe med et udlæg. Hvad der bliver overført til og fra denne konto angives i et Excel-ark.
+* **"S/M PF"**-kontoen er den vi får et udtræk over fra dig - her linker jeg til de udtræk jeg får i det samme Excel-ark som intern-konto-oversigten findes i, så formændene altid kan orientere sig.
+* **"Pengekassen"** - indeholder et mindre kontantbeløb som benyttes til betaling af billetter, veksel etc. Beløbet, samt seneste person kassen har været udlånt til står i det samme Excel-ark som nævnt ovenover. 
+
+For at gøre det nemt for vore rådsformænd at holde et overblik, har de adgang til dette Excel-ark som ligger online. Dette betyder at de altid kan orientere sig omkring den økonomiske situation (billeder nedenunder).
 Her er der datoer for hvornår arket sidst er blevet opdateret og der er mulighed for at vælge kun at se oversigten (nederste billede), hvis man ikke vil gå i detaljer med de enkelte udlæg. 
 
-Opstår der store udlæg informeres rådsformændene idet du finder ud af det.
+_Opstår der store udlæg informeres rådsformændene idet du selv bliver informeret._
 
-For at holde styr på kvitteringer og fakturaer er der oprettet individuelle mapper. Mapperne har undermapper med årstal og arrangement, hvilket gør det nemt at finde tilbage til.
+For at holde styr på kvitteringer og fakturaer på event-niveau. Der der oprettet individuelle mapper på Drive. Mapperne har undermapper med årstal og arrangement, hvilket gør det nemt at finde tilbage til.
 
 **Oversigt over penge på PF-kontoen** (styret af sekretariatet)
 
