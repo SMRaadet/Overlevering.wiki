@@ -13,6 +13,7 @@ Skal du oprette en overlevering? Så kan du med fordel benytte denne skabelon ti
  * [[Sponsorarrangementer|o-sponsorarrangementer]]
 
 #### Socialt
+Til alle events hvor økonomien styres af S/M-rådet er det vigtig at kunne dokumentere alle udlæg med kvitteringer! Tag enten billeder af disse, eller sørg for at samle dem alle i en mappe, så det er nemt at medregne og finde igen senere.
  * [[SMØLF|o-SMØLF]]
  * [[Sensommerfest|o-sensommerfest]]
  * [[S/M pigeaften|o-sm-pigeaften]]
