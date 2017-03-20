@@ -10,7 +10,7 @@ Som økonomiansvarlig står du for at godkende alle udlæg og budgetter i rådsr
 ### Strukturen i dag
 #### Værd at vide som Økonomiansvarlig (generelt)
 * Læs: [Håndbog for økonomiansvarlige i studieråd](https://drive.google.com/open?id=0B8u1kihaNmAzUDVqR0VIaFBBRHc)
-* Læs: [how-to-budget-og-regnskab](https://docs.google.com/document/d/1Xw64IxGZVcPP4fS2Jh637VomNsVn2wzlE38CGqOIlcY/edit) (og mind rådsmedlemmerne om processen)
+* Læs: [how-to-budget-og-regnskab](https://github.com/SMRaadet/Overlevering/blob/master/How-to%20budget%20og%20regnskab%20-%20S%252FM-r%C3%A5det%202017.pdf)
 * Link til regnskabsskabelon [her](https://docs.google.com/spreadsheets/d/1yFoZxKfHhop0d-DzAyhnNw7N5P6vQC5NZo5tFqvE_OU/edit#gid=0)
 
 *Husk at opdatere denne, hvis der er udkommet en ny version - erstat versionen i Drive*
