@@ -6,7 +6,7 @@ Skal du oprette en overlevering? Så kan du med fordel benytte denne skabelon ti
  * [[Møder - tips og tricks|o-møder]]
  * Ansvarsposter - [hurtigt overblik](https://goo.gl/BQapwp)
    * [[Formandsposten|o-formand]]
-   * [[Økonomiansvarlig|o-okonomi]]
+   * [[Økonomiansvarlig|o-Økonomi]]
    * [[FR-repræsentanter|o-FR]]
    * [[Socialudvalgsrepræsentanter|o-social]]
    * [[Institutstudienævnet (ISN)|o-isn]]
