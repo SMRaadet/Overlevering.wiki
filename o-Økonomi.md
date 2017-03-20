@@ -7,15 +7,13 @@
 ### Beskrivelse (fra [PDF](https://docs.google.com/document/d/129MLGhefmV7vucngyFWKLpqv-dp2p3Hj-4cA1Fh3CIU/edit))
 Som økonomiansvarlig står du for at godkende alle udlæg og budgetter i rådsregi. Du vejleder rådsformændene om hvor rådet står økonomisk og hvorvidt det kan lade sig gøre at bruge penge på rådets forskellige arrangementer. Som økonomiansvarlig er det en god idé at have basic Excel-viden, kunne lide at rode med tal og budgettere for året. Det er dig der står for at udlæg og fakturaer fra forskellige arrangementer bliver tilbagebetalt.
 
-### Om posten
+### Strukturen i dag
 #### Værd at vide som Økonomiansvarlig generelt
 Læs: [Håndbog for økonomiansvarlige i studieråd](https://drive.google.com/open?id=0B8u1kihaNmAzUDVqR0VIaFBBRHc)
 
 *Husk at opdatere denne, hvis der er udkommet en ny version - erstat versionen i Drive*
 
 #### Værd at vide som Økonomiansvarlig i S/M-rådet
-
-### Strukturen i dag
 *Opdater hvis der kommer ændringer til processen.*
 
 Vi har en regel om, at man senest en måned inden et arrangement skal fremlægge et budget. Her redegør man kort for de udlæg der er i forbindelse med arrangementet og de resterende medlemmer af rådet får mulighed for at udfordre budgettet og stille kritiske spørgsmål. Er det et af vore "kærnearrangementer" som vi sætter fokus på (ifm, faglighed eller socialt) laver vi, fordi vi har så pæn en økonomi gerne en underskudsdækning -- dette er også nemt at få gjort, da vi i god tid kan se, hvordan økonomien ser ud. 
