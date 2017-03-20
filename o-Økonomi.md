@@ -32,10 +32,27 @@ Opstår der store udlæg informeres rådsformændene idet du finder ud af det.
 
 For at holde styr på kvitteringer og fakturaer er der oprettet individuelle mapper. Mapperne har undermapper med årstal og arrangement, hvilket gør det nemt at finde tilbage til.
 
-![Oversigt-PF](https://drive.google.com/open?id=0B0i5YWgFdLkQTjlWZjNxSUhoS1hDRU5zbUpib28xWDBsSzBr)
+**Oversigt over penge på PF-kontoen** (styret af sekretariatet)
 
-![Oversigt-Intern](https://drive.google.com/open?id=0B0i5YWgFdLkQYkJwbXJaN1MtQWZ4RTl2S0hBUTEwMkNreHcw)
+*Her får vi et udtræk. Det er disse der er linket til på hver linje*
 
-![Pengekassen](https://drive.google.com/open?id=0B0i5YWgFdLkQVlJleE0wQzEyN0tTbnZwVHpRdVV6d24xV0tN)
+<img src="https://github.com/SMRaadet/Overlevering/blob/master/konto-pf.png" width="700" height="200" />
 
-![Kontobalance - alle konti](https://drive.google.com/open?id=0B0i5YWgFdLkQM3lTRFpXYmNwVGNrY2Z3NVpnX0lsMkc0NVRj)
+**Oversigt over penge internt**
+
+*Disse udgifter gemmes der kvitteringer for af den økonomiansvarlige, alle udlæg dokumenteres*
+
+<img src="https://github.com/SMRaadet/Overlevering/blob/master/konto-intern.png" width="700" height="500" />
+
+**Oversigt over penge i pengekassen**
+
+<img src="https://github.com/SMRaadet/Overlevering/blob/master/pengekasse.png" width="500" height="350" />
+
+**Generelt overblik**
+
+*Dette overblik er lavet for at kunne give rådsformændene et hurtigt overblik over hvordan økonomien ser ud og hvornår den sidst er blevet opdateret.*
+
+<img src="https://github.com/SMRaadet/Overlevering/blob/master/fuld-oversigt.png" width="500" height="400" />
+
+----
+Har du forslag til ændringer så raise et issue, eller skriv til den ansvarlige.
