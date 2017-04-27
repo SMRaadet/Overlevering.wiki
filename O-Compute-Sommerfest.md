@@ -1,6 +1,6 @@
 |**Hurtige facts**         |      |
 |--------------------------|------| 
-| Størrelse på styregruppe | x personer|
+| Størrelse på styregruppe | 3 personer|
 | Tidspunkt for event      | <angiv måned>|
 | Anbefalede lokaler       | <angiv navn> |
 | Varighed                 | <angiv ca. tidsrum> |
