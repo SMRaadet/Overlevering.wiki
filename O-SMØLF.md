@@ -1,4 +1,4 @@
-|**Hurtige facts**         |      |
+|**Hurtige facts**         |   (Det arrangere sig selv)   |
 |--------------------------|------| 
 | Størrelse på styregruppe | x personer|
 | Tidspunkt for event      | <angiv måned>|
