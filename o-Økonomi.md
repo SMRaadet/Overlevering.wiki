@@ -23,7 +23,7 @@ Som økonomiansvarlig står du for at godkende alle udlæg og budgetter i rådsr
 **Dine opgaver**
 * Holde styr på udlæg i S/M-regi
 * Tilbagebetale for _dokumenterede_ udlæg
-* [Indkræve fakturaer og sponsorater](https://github.com/SMRaadet/Overlevering/blob/master/regninger) ifm. alle arrangementer der involverer eksterne parter
+* Indkræve fakturaer og sponsorater ifm. alle arrangementer der involverer eksterne parter (sørge for at skrive til sekretariatet, så de kan lave en faktura)
 * Tjekke op på, at alle arrangementer udarbejder både et _budget_ *inden* og et _regnskab_ **efter** et arrangmement -- og at det der står passer med virkeligheden!
 
 Vi har en regel om, at man senest en måned inden et arrangement skal fremlægge et budget. Her redegør man kort for de udlæg der er i forbindelse med arrangementet og de resterende medlemmer af rådet får mulighed for at udfordre budgettet og stille kritiske spørgsmål. Er det et af vore "kærnearrangementer" som vi sætter fokus på (ifm, faglighed eller socialt) laver vi, fordi vi har så pæn en økonomi gerne en underskudsdækning -- dette er også nemt at få gjort, da vi i god tid kan se, hvordan økonomien ser ud. 
