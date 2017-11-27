@@ -4,17 +4,7 @@
 
 <img src="https://github.com/SMRaadet/Overlevering/blob/master/SM%20logo.jpg" width="500" height="350" />
 
-**Kommende rådsmøder**
-
-* Tir 28. Marts
-* Ons 3. Maj
-* Tir 13. Juni
-
-_Sommerferie_
-
-* Ons 13. September
-* Man 2. Oktober 
-* Man 30. Oktober
-* Tir 28. November
-* Ons 10. Januar 2018
-* Tir 30. Januar 2018
+**Quick-links**
+* [Dagsorden](https://drive.google.com/drive/folders/0B9Rd9WbhEP7qYnc1a1o3cnY3d2c)
+* [Referat](https://drive.google.com/drive/folders/0B9Rd9WbhEP7qd0Rxdzh2cUU0aDA)
+* [Konstitueringslister](https://drive.google.com/drive/folders/0B9Rd9WbhEP7qZlhaOTVSQnl6MFE)
