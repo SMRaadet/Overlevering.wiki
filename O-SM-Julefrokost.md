@@ -25,12 +25,10 @@ Tidligere er nedenstående lokaler benyttet. Skemaet beskriver pros og cons ved 
 #### Tips og tricks siden sidst
 
 ### Økonomi
-#### Budget 
-* 2016
-* 2015
+#### Budget
 * 2014
 
 #### Regnskab 
-* 2016
-* 2015
+* [2016 - budget/regnskab](https://drive.google.com/open?id=1ptJQZ8RffTgSOB3kMpgZUWtfRird1rO_)
+* [2015 - budget/regnskab](https://drive.google.com/open?id=1GSEez5CHKRjYjR0X6ym-crVkCH0l53YZ)
 * 2014
