@@ -72,12 +72,13 @@ Tidligere er nedenstående lokaler benyttet. Skemaet beskriver pros og cons ved 
 *Her må I gerne linke til en PDF-fil af de endelige resultater.*
 
 #### Budget
-* 2016
+* [2016](https://drive.google.com/open?id=0B0i5YWgFdLkQTC10OTlPWVg5emM)
 * 2015
 * 2014
 
 #### Regnskab
-* 2016
+* [2017](https://drive.google.com/open?id=1yO2nRTAozF8hzrNE9kQWi4smriPlTY2V)
+* [2016](https://drive.google.com/open?id=0B0i5YWgFdLkQamhSZWVRZjdLTGc)
 * [2015](https://drive.google.com/open?id=0B0i5YWgFdLkQdWtvVU9QOFNvVU0)
 * [2014](https://drive.google.com/open?id=0B0i5YWgFdLkQWWRic3VEOFFBX1k)
 
