@@ -23,6 +23,7 @@ Som økonomiansvarlig står du for at godkende alle udlæg og budgetter i rådsr
 **Dine opgaver**
 * Holde styr på udlæg i S/M-regi
 * Tilbagebetale for _dokumenterede_ udlæg
+  * [Gyldige/ugyldige kvitteringer og generelle regler fra PF](o-økonomi-kvitteringer)
 * Indkræve fakturaer og sponsorater ifm. alle arrangementer der involverer eksterne parter (sørge for at skrive til sekretariatet, så de kan lave en faktura)
 * Tjekke op på, at alle arrangementer udarbejder både et _budget_ *inden* og et _regnskab_ **efter** et arrangmement -- og at det der står passer med virkeligheden!
 
