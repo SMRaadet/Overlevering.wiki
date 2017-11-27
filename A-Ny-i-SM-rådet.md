@@ -11,18 +11,19 @@ S/M-rådet er studierådet for de studerende der læser Softwareteknologi eller 
 Årshjulet er lavet for at give et hurtigt overblik over, hvordan et år i rådet ser ud. Hver af de nævnte events er uddybet i det tilhørende link. Årshjulet følger DTU's kalenderår startende i august.
 
 | Måned      | Events         | Kommentar |
-| ---------- |----------------|-------------------|
-| September  | [[Sensommerfest|o-sensommerfest]], Konstituerende rådsmøde |  |
-| Oktober    | [[Introtur|o-sm-introtur]]       |   |
-| November   | [[S/M-pigeaften|o-sm-pigeaften]]  |     |
+|:---------- |----------------|:-------------------|
+| September  | [Sensommerfest](o-sensommerfest)       |   |
+|            | Konstituerende rådsmøde                |   |
+| Oktober    | [Introtur](o-sm-introtur)              |   |
+| November   | [S/M-pigeaften](o-sm-pigeaften)        |   |
 |            | Forhåndsgodkendelse af KABS og repræsentanter til PF's bestyrelse |   |
-| December   | [[Julefrokost|o-sm-julefrokost]]    |     |
-| Januar     | [[Visionsseminar|o-visionsseminar]] |    |
-| Februar    | Endeligt valg til alle PF's organer  |   |
-| Marts      | [[Hyttetur|o-sm-hyttetur]]      |   |
-|            | [[S/M Påskefrokost|o-sm-påskefrokost]]  |   |
-| April      | Evt. [[S/M-ØLF|o-SMØLF]]  |   |
-| Maj        | Årsfest       |   |
-| Juni       | [[Compute sommerfest|o-compute-sommerfest]]   |  |
-| Juli       |               |     |
-| August     |               |     |
+| December   | [Julefrokost](o-sm-julefrokost)        |   |
+| Januar     | [Visionsseminar](o-visionsseminar)     |   |
+| Februar    | Endeligt valg til alle PF's organer    |   |
+| Marts      | [Hyttetur](o-sm-hyttetur)              |   |
+|            | [S/M Påskefrokost](o-sm-påskefrokost)  |   |
+| April      | Evt. [S/M-ØLF](o-SMØLF)                |   |
+| Maj        | Årsfest                                |   |
+| Juni       | [Compute sommerfest](o-compute-sommerfest)   |  |
+| Juli       |                |   |
+| August     |                |   |
