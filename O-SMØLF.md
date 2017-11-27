@@ -25,12 +25,8 @@ Tidligere er nedenstående lokaler benyttet. Skemaet beskriver pros og cons ved 
 #### Tips og tricks siden sidst
 
 ### Økonomi
-#### Budget 
-* 2016
-* 2015
-* 2014
-
-#### Regnskab 
-* 2016
-* 2015
+#### Budget/regnskab
+* [2017](https://docs.google.com/spreadsheets/d/1GaXAecdtumVaKPxMQoJzMxWMFg06yqm-jlw27-RkyJk/edit?usp=sharing)
+* 2016 - SMØLF ikke afholdt
+* [2015](https://drive.google.com/open?id=1Rj-6goghYwnZeIGP9rWa0lrEjtcgMXDo)
 * 2014
