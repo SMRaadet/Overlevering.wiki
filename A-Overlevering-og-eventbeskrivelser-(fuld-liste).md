@@ -35,6 +35,6 @@ Til alle events hvor økonomien styres af S/M-rådet er det vigtig at kunne doku
 * [Hvordan udformes et budget?](https://github.com/SMRaadet/Overlevering/blob/master/How-to%20budget%20og%20regnskab%20-%20S%252FM-r%C3%A5det%202017.pdf)
 
 ### Skabeloner
-*Nogle af disse findes ogsåpå CampusNet. For at lette tilgængeligheden er de også tilføjet her*
+*Nogle af disse findes også på CampusNet. For at lette tilgængeligheden er de også tilføjet her*
 * [Budget - events](https://drive.google.com/open?id=1yFoZxKfHhop0d-DzAyhnNw7N5P6vQC5NZo5tFqvE_OU)
 * [Tilmeldingsark](https://drive.google.com/open?id=1qVD4vd8ABpyS0ptKZRpJsjl3MIbhlX9YXXFNwl1EV0w)
