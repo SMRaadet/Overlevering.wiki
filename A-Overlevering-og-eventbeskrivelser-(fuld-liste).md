@@ -3,32 +3,32 @@ Overleveringerne indeholder beskrivelse af det pågældende event, et estimat af
 Skal du oprette en overlevering? Så kan du med fordel benytte denne skabelon til at opsætte din side med. Så slipper du selv for at bøvle med DokuWiki. Bare kopier alt fra denne side.
 
 ### Generelt
- * [[Møder - tips og tricks|o-møder]]
+ * [Møder - tips og tricks](o-møder)
  * Ansvarsposter - [hurtigt overblik](https://goo.gl/BQapwp)
-   * [[Formandsposten|o-formand]]
-   * [[Økonomiansvarlig|o-Økonomi]]
-   * [[FR-repræsentanter|o-FR]]
-   * [[Socialudvalgsrepræsentanter|o-social]]
-   * [[Institutstudienævnet (ISN)|o-isn]]
-   * [[Fagligudvalget|o-faglig]]
- * [[Visionsseminar|o-visionsseminar]]
+   * [Formandsposten](o-formand)
+   * [Økonomiansvarlig](o-Økonomi)
+   * [FR-repræsentanter](o-FR)
+   * [Socialudvalgsrepræsentanter](o-social)
+   * [Institutstudienævnet (ISN)](o-isn
+   * [Fagligudvalget](o-faglig)
+ * [Visionsseminar](o-visionsseminar)
 
 ### Arrangementer og faste events
 #### Fagligt
- * [[Studiecafé|o-sm-studiecafé]]
- * [[Sponsorarrangementer|o-sponsorarrangementer]]
+ * [Studiecafé](o-sm-studiecafé)
+ * [Sponsorarrangementer](o-sponsorarrangementer)
 
 #### Socialt
 Til alle events hvor økonomien styres af S/M-rådet er det vigtig at kunne dokumentere alle udlæg med kvitteringer! Tag enten billeder af disse, eller sørg for at samle dem alle i en mappe, så det er nemt at medregne og finde igen senere.
- * [[SMØLF|o-SMØLF]]
- * [[Sensommerfest|o-sensommerfest]]
- * [[S/M pigeaften|o-sm-pigeaften]]
- * [[S/M Hyttetur|o-sm-hyttetur]]
- * [[S/M Introtur|o-sm-introtur]]
- * [[S/M julefrokost|o-sm-julefrokost]]
+ * [SMØLF](o-SMØLF)
+ * [Sensommerfest](o-sensommerfest)
+ * [S/M pigeaften](o-sm-pigeaften)
+ * [S/M Hyttetur](o-sm-hyttetur)
+ * [S/M Introtur](o-sm-introtur)
+ * [S/M julefrokost](o-sm-julefrokost)
 
 ### Interne events
-* [[Påskefrokost|o-sm-påskefrokost]]
+* [Påskefrokost](o-sm-påskefrokost)
 
 ### How-to - step-by-step beskrivelser af procedurer
 *Beskrivelser af procedurer*
