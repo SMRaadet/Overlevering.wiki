@@ -1,5 +1,3 @@
-# ISN (Institutstudienævn)
-
 Fra den [officielle side](http://www.compute.dtu.dk/uddannelse/studienaevn):
 > Studienævnet er overordnet ansvarlig for formulering og planlægning af bachelor- og kandidatkurser samt evaluering, censur og udvikling af kurserne. Studienævnet bidrager til formulering af studie- og eksamensplaner.
 
