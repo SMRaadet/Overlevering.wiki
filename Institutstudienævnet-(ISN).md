@@ -45,7 +45,7 @@ Der er fire vigtige elementer i en kursusevaluering.
 * **Skema C**: Kommentarene, som giver det egentlige indblik i, hvad der gik godt og skidt.
 * **Eksamens-evalueringen**: Hvordan gik eksamen?
 
-Her er nogle ting at kigge efter ved hver del?
+Her er nogle ting at kigge efter ved hver del:
 
 Skema A:
 * Hvad er gennemsnitsværdien for hvert felt? Er den alarmerende lav?
