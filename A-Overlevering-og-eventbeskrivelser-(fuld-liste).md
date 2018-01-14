@@ -9,7 +9,7 @@ Skal du oprette en overlevering? Så kan du med fordel benytte denne skabelon ti
    * [Økonomiansvarlig](o-Økonomi)
    * [FR-repræsentanter](o-FR)
    * [Socialudvalgsrepræsentanter](o-social)
-   * [Institutstudienævnet (ISN)](o-isn)
+   * [Institutstudienævnet (ISN)](Institutstudienævnet-(ISN))
    * [Fagligudvalget](o-faglig)
  * [Visionsseminar](o-visionsseminar)
 
