@@ -30,6 +30,7 @@ Tidligere er nedenstående lokaler benyttet. Skemaet beskriver pros og cons ved 
 * Dørmænd i tilfælde af åben fest
 
 #### Tips og tricks siden sidst
+* Brug Google Sheets til billetsalg, eller noget lige så smart, da der er rigtig mange deltagere.
 * Det er en rigtig god idé at bruge MobilePay til betaling i baren. Brug separat konto som står i 0 til at begynde med - det bliver noget rigtig rod med så stort total beløb på privat konto. Dette gør regnskabet let at lave.
 
 #### Problemer
