@@ -1,6 +1,6 @@
 | Hurtige facts            |      |
 |--------------------------|------| 
-| Størrelse på styregruppe | 11 personer|
+| Størrelse på styregruppe | 8-11 personer|
 | Tidspunkt for event      | December (eller sen november) |
 | Anbefalede lokaler       | Læsesalen (+ S-hus) |
 | Varighed                 | 18:00 - 02:00 |
