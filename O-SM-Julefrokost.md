@@ -10,13 +10,16 @@ S/M Julefrokost er det største event for (alle) S/M'ere. Julefrosten består af
 
 #### Planlægning i styregruppen
 Punkter det er godt for styregruppen at få på plads så hurtigt som muligt:
+* Dato
+* Lokation
+* Ansvarsposter: Menu, Snaps, Alkohol/S-hus kontakt, Oppyntning, Økonomi
 
 #### Booking af lokaler
 Tidligere er nedenstående lokaler benyttet. Skemaet beskriver pros og cons ved alle de forskellige lokationer og prøver at give et overblik over, hvad der er det bedste valg.
 
 | Sted |Kapacitet | Pros | Cons | Rangering (1-5) |
 |------|----------|------|------|-----------------|
-|      |          |      |      |                 |
+| Læsesalen + S-hus     | Mulighed for at rengøre og lukke læsesal ned efter spisning         |      |      |                 |
 |      |          |      |      |                 |
 
 #### Arbejde på dagen
