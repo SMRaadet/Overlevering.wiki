@@ -19,8 +19,7 @@ Tidligere er nedenstående lokaler benyttet. Skemaet beskriver pros og cons ved 
 
 | Sted |Kapacitet | Pros | Cons | Rangering (1-5) |
 |------|----------|------|------|-----------------|
-| Læsesalen + S-hus     | Mulighed for at rengøre og lukke læsesal ned efter spisning, hvor festen så rykker ind i S-huset         |  Et stort gulvareal for begge lokaler giver meget rengøring    |   5   |           
-|
+| Læsesalen + S-hus     | Mulighed for at rengøre og lukke læsesal ned efter spisning, hvor festen så rykker ind i S-huset         | 150 | Et stort gulvareal for begge lokaler giver meget rengøring    |   5   |       
 |      |          |      |      |                 |
 
 #### Arbejde på dagen
