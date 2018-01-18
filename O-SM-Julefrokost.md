@@ -6,7 +6,7 @@
 | Varighed                 | 18:00 - 02:00 |
 
 ### Kort beskrivelse 
-S/M Julefrokost er det største event for (alle) S/M'ere. Julefrosten er en fest består af en stor julemenu efterfulgt af mulighed for dans. Under hele seancen er der salg af øl og snaps, samt sodavand og drinks. Der er som regel et tema som oppyntningen tager udgangspunkt i, og som det er frivilligt at følge i form af påklædning. Undervejs vil der typisk være aktiviteter i form af quiz, lege eller andre fælles ting.
+S/M Julefrokost er det største event for (alle) S/M'ere. Julefrosten er en fest bestående af en stor julemenu efterfulgt af mulighed for dans. Under hele seancen er der salg af øl og snaps, samt sodavand og drinks. Der er som regel et tema som oppyntningen tager udgangspunkt i, og som det er frivilligt at følge i form af påklædning. Undervejs vil der typisk være aktiviteter i form af quiz, lege eller andre fælles ting.
 
 #### Planlægning i styregruppen
 Punkter det er godt for styregruppen at få på plads så hurtigt som muligt:
