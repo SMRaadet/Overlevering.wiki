@@ -1,12 +1,12 @@
 | Hurtige facts            |      |
 |--------------------------|------| 
-| Størrelse på styregruppe | x personer|
-| Tidspunkt for event      | <angiv måned>|
-| Anbefalede lokaler       | <angiv navn> |
-| Varighed                 | <angiv ca. tidsrum> |
+| Størrelse på styregruppe | 11 personer|
+| Tidspunkt for event      | December (eller sen november) |
+| Anbefalede lokaler       | Læsesalen (+ S-hus) |
+| Varighed                 | 18:00 - 02:00 |
 
 ### Kort beskrivelse 
-<beskriv eventet overordnet>
+S/M Julefrokost er det største event for (alle) S/M'ere. Julefrosten består af en stor julemenu efterfulgt af mulighed for dans. Der er som regel et tema som oppyntningen tager udgangspunkt i, og som det er frivilligt at følge i form af påklædning. Undervejs vil der typisk være aktiviteter i form af quiz, lege eller andre fælles ting.
 
 #### Planlægning i styregruppen
 Punkter det er godt for styregruppen at få på plads så hurtigt som muligt:
