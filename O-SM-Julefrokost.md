@@ -6,7 +6,7 @@
 | Varighed                 | 18:00 - 02:00 |
 
 ### Kort beskrivelse 
-S/M Julefrokost er det største event for (alle) S/M'ere. Julefrosten består af en stor julemenu efterfulgt af mulighed for dans. Der er som regel et tema som oppyntningen tager udgangspunkt i, og som det er frivilligt at følge i form af påklædning. Undervejs vil der typisk være aktiviteter i form af quiz, lege eller andre fælles ting.
+S/M Julefrokost er det største event for (alle) S/M'ere. Julefrosten er en fest består af en stor julemenu efterfulgt af mulighed for dans. Under hele seancen er der salg af øl og snaps, samt sodavand og drinks. Der er som regel et tema som oppyntningen tager udgangspunkt i, og som det er frivilligt at følge i form af påklædning. Undervejs vil der typisk være aktiviteter i form af quiz, lege eller andre fælles ting.
 
 #### Planlægning i styregruppen
 Punkter det er godt for styregruppen at få på plads så hurtigt som muligt:
@@ -30,6 +30,12 @@ Tidligere er nedenstående lokaler benyttet. Skemaet beskriver pros og cons ved 
 * Dørmænd i tilfælde af åben fest
 
 #### Tips og tricks siden sidst
+* Det er en rigtig god idé at bruge MobilePay til betaling i baren. Brug separat konto som står i 0 til at begynde med - det bliver noget rigtig rod med så stort total beløb på privat konto. Dette gør regnskabet let at lave.
+
+#### Problemer
+I 2017 havde vi følgende problemer:
+* Festen startede med en periode på omkring halvanden time hvor der ikke kunne sælges øl ved baren i S-huset, da S-huset brugte længere tid på at lukke ned. Vi kunne derfor ikke få overdraget baren som planlagt. Den kortsigtede løsning var at rette gæsternes opmærksomhed på Kælderbaren der åbner kl 19. Langsigtet løsning ikke fundet.
+* Problemer i forhold til S-huset og reglerne om åbne og lukkede events. Eventet blev afholdt som en åben fest, hvor alle DTU'er (studerende såvel som medarbejdere) er velkomne efter kl 22. Arrangørerne havde gennem udleverede papirer og kommunikation med S-huset ikke fået ad vide at denne type arrangement krævede minimum én ædru blandt arrangørerne samt dørvagter (som gerne må være arrangører eller deltagere der hjælper til). Dette gjorde at vi var nødt til spontant at implementere dørvagter på skift, og tjekke alle udefrakommendes studie/medarbejder-kort. Adgang må kun blive givet ved forevisning af en af disse. Det største problem ved dette var faktisk den adfærd som nogle af de frivillige dørvagter blev mødt med af udefrakommende: nogle få blev vrede og mente ikke at S-huset kunne holde folk ude uden studiekort, hvilke ikke var en rar oplevelse for dørvagterne. Tip: S-husets vagter vil være til stede hvis Kælderbaren er åben, og man kan hive fat i dem, skulle der opstå problematikker.
 
 ### Økonomi
 #### Budget
