@@ -33,7 +33,7 @@ Tidligere er nedenstående lokaler benyttet. Skemaet beskriver pros og cons ved 
 
 ### Økonomi
 #### Budget
-* [2017 budget] - (https://drive.google.com/file/d/1JTslUUWJ9Pga4HAyqAVeviyOb54MMxLQ/view?usp=sharing)
+* [2017 budget](https://drive.google.com/file/d/1JTslUUWJ9Pga4HAyqAVeviyOb54MMxLQ/view?usp=sharing)
 
 #### Regnskab 
 * 2017 - Kommer op inden udgangen af januar, da betalinger afventes
