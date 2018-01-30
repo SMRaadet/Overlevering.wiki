@@ -9,4 +9,6 @@
 
 Hvis du har brug for hjælp til opsætning af noget i Markdown så kig [her](https://guides.github.com/features/mastering-markdown/)
 
-For at redigere skal du have en GitHub profil og være tilføjet til [SMRaadet](https://github.com/orgs/SMRaadet/people)-gruppen (skriv en besked til en af medlemmerne for at blive tilføjet).
+En liste over kommende events kan ses under [Ny i Rådet](https://github.com/SMRaadet/Overlevering/wiki/A-Ny-i-SM-rådet).
+
+**For at redigere skal du have en GitHub profil og være tilføjet til [SMRaadet](https://github.com/orgs/SMRaadet/people)-gruppen (skriv en besked til en af medlemmerne for at blive tilføjet).**
