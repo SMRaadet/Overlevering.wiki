@@ -21,7 +21,6 @@ Tidligere er nedenstående lokaler benyttet. Skemaet beskriver pros og cons ved 
 | Sted |Kapacitet | Pros | Cons | Rangering (1-5) |
 |------|----------|------|------|-----------------|
 | Matematik Torvet |          |      |      |                 |
-|------|----------|------|------|-----------------|
 | Ved siden af 324| 40 | Ligger centralt og isoleret| Folk inden i 324 klager over musik og røg fra grill | 3 |
 
 #### Arbejde og hjælp på dagen
