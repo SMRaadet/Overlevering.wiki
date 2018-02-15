@@ -1,7 +1,7 @@
 |**Hurtige facts**         |      |
 |--------------------------|------| 
 | Størrelse på styregruppe | 3 personer|
-| Tidspunkt for event      | <angiv måned>|
+| Tidspunkt for event      | Juni|
 | Anbefalede lokaler       | Udendørs, Matematik torvet eller ved siden af 324 |
 | Varighed                 | 2-4 timer |
 
