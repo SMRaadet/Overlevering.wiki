@@ -1,17 +1,20 @@
 |**Hurtige facts**         |      |
 |--------------------------|------| 
 | Størrelse på styregruppe | 1 til organisering, 2-3 til at hjælpe på dagen|
-| Tidspunkt for event      | <1 gang om måneden>|
-| Anbefalede lokaler       | <302, 303 (tæt på Compute køkkener)> |
-| Varighed                 | <Ca 12:00-18:00> |
+| Tidspunkt for event      | 1 gang om måneden |
+| Anbefalede lokaler       | 302, 303 (tæt på Compute køkkener) |
+| Varighed                 | Ca 12:00-18:00 |
 
 ### Kort beskrivelse 
 Ca. én gang om måneden afholdes en studiecafé for alle på SM. Der vil være gratis kaffe, te og kage i bookede områder/lokaler.
 
 #### Planlægning i styregruppen
-* Find en dato
+* Find en dato (Gerne hvor russerne har fri) 
 * Kontakt Christian Henriksen for at booke lokale (Han er ret fleksibel, så det kan gøres med kort varsel, men det anbefales af gøre det min. en uge før afholdelsen)
 * Lav et facebook event 
+* Bed vektorerne om at invitere deres russere 
+* Sørg for at der er købt nok kaffe/koppper/te/sukker og at der er frivillige til at bage kage.
+* Der kan sagtens blive brugt 2 poser kaffe pr gang samt 1 pakke te-breve og 100 plastik kopper. 
 
 
 #### Booking af lokaler
@@ -23,8 +26,13 @@ Tidligere er nedenstående lokaler benyttet. Skemaet beskriver pros og cons ved 
 |      |          |      |      |                 |
 
 #### Udmelding til SM'erne
+Sker typisk ved et facebook event som postes på facebook gruppen SM (alle årgange) samt på SM-rådets infoside.
 
 #### Arbejde på dagen
-* Beskriv hvad der skal ske på dagen
+* Computes køkkener må benyttes til at lave kaffe. Vi medbringer egen kaffe, men låner maskiner, filtre og kander. 
+* Christian Henriksen har bedt om at det er den/de samme person/personer, som befinder sig på køkkenerne. Der er køkken på 1. sal i 303b samt 1. sal i 324. 
+* Sørg for at der er rent når køkkenet forlades 
+* Start gerne med 4 kander kaffe nå studiecaféen åbner. Det tager i alt ca. 10 min per kande (inkl rengøring og at sætte en ny maskine i gang). 
 
 #### Tips og tricks siden sidst
+Mere kage
