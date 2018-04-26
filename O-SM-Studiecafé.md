@@ -16,7 +16,7 @@ Tidligere er nedenstående lokaler benyttet. Skemaet beskriver pros og cons ved 
 
 | Sted |Kapacitet | Pros | Cons | Rangering (1-5) |
 |------|----------|------|------|-----------------|
-|      |          |      |      |                 |
+|  3    |          |      |      |                 |
 |      |          |      |      |                 |
 
 #### Udmelding til SM'erne
