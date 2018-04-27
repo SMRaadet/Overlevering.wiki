@@ -2,11 +2,11 @@
 |--------------------------|------| 
 | Størrelse på styregruppe | 1 til organisering, 2-3 til at hjælpe på dagen|
 | Tidspunkt for event      | 1 gang om måneden |
-| Anbefalede lokaler       | 302, 303 (tæt på Compute køkkener) |
-| Varighed                 | Ca 12:00-18:00 |
+| Anbefalede lokaler       | 302, 303, 324 (tæt på Compute køkkener) |
+| Varighed                 | Ca 13:00-18:00 |
 
 ### Kort beskrivelse 
-Ca. én gang om måneden afholdes en studiecafé for alle på SM. Der vil være gratis kaffe, te og kage i bookede områder/lokaler.
+Ca. én gang om måneden afholdes en studiecafé for alle på SM. Der vil være gratis kaffe, te og kage i bookede områder/lokaler. Formålet med caféen er at samle SM på et sted og skabe relationer på tværs af årgange. I fremtiden kunne det være fedt, hvis der er hjælp til fag som Mat1, Fysik, Statistik, Diskret Mat.
 
 #### Planlægning i styregruppen
 * Find en dato (Gerne hvor russerne har fri) 
@@ -22,8 +22,9 @@ Tidligere er nedenstående lokaler benyttet. Skemaet beskriver pros og cons ved 
 
 | Sted |Kapacitet | Pros | Cons | Rangering (1-5) |
 |------|----------|------|------|-----------------|
-|  3    |          |      |      |                 |
-|      |          |      |      |                 |
+|  302  |  Hele 1. etage   | Super godt "aflukket" område  | Langt til Kaffe, begrænset ledighed  |                 |
+|  303  |          | auditorier og fællesområder. Unlimited ledighed i fællesområder |  begrænset ledighed i auditorier    |                 |
+| 324 rum 060/040 | | Meget tæt på køkken | Begrænset ledighed| | 
 
 #### Udmelding til SM'erne
 Sker typisk ved et facebook event som postes på facebook gruppen SM (alle årgange) samt på SM-rådets infoside.
