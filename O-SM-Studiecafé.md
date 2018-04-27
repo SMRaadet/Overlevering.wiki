@@ -23,7 +23,7 @@ Tidligere er nedenstående lokaler benyttet. Skemaet beskriver pros og cons ved 
 | Sted |Kapacitet | Pros | Cons | Rangering (1-5) |
 |------|----------|------|------|-----------------|
 |  302  |  Hele 1. etage   | Super godt "aflukket" område  | Langt til Kaffe, begrænset ledighed  |                 |
-|  303  |          | Gode områder. Unlimited ledighed i fællesområder |  Begrænset ledighed i auditorier    |                 |
+|  303  | Auditorier + fællesområder          | Gode områder. Unlimited ledighed i fællesområder |  Begrænset ledighed i auditorier    |                 |
 | 324  | rum 060/040, evt kan "øerne" også bookes | Meget tæt på køkken | Begrænset ledighed| | 
 
 #### Udmelding til SM'erne
