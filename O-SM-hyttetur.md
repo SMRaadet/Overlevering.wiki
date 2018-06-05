@@ -22,6 +22,12 @@ Tidligere er nedenstående lokaler benyttet. Skemaet beskriver pros og cons ved 
 |--------------|--------------|----------------|-----------------------------------------|-----------------|
 | Klintehytten | 75 max, 65 anb. | En dejlig hytte. | Nogle dårlige senge, dårlig køkken |      3½         |
 | Sommerlejren | 48 + 12 + 4   | Fedt udeareal(multibane), sød hyttefar, naboer ikke så stort problem | Man sidder ret tæt i spisesalen. Ikke så stor kapacitet. | 4½ |
+||||||
+
+Husk at booke i god tid!!!
+For sen booking førte til at weekenden før Mat1 var den eneste ledige til hytteturen '18, og dette gjorde at mange ikke kunne deltage.
+Dette er dog ikke altid arrangørgruppens ansvar, da det kan gøres før arrangørerne melder sig.
+
 
 #### Arbejde på turen
  * En rigtig nem tur at _winge_
@@ -32,9 +38,17 @@ Lav en poster á la den fra 2016: https://docs.google.com/document/d/1yq_DENbG66
 
 Vi har haft problemer med at folk meldte sig på tilmeldings excelarket, men sent fandt ud af at de ikke alligevel ville med, så sørg for at folk betaler hurtigt og lav en venteliste.
 
-Husk at booke uden for Mat1 projekt, da mange ikke kan tage med pga. det.
-Så husk at booke i god tid, da for sen booking førte til at weekenden før Mat1 var den eneste ledige til hytteturen '18
-Dette er dog ikke altid arrangørgruppens ansvar, da det kan gøres lang tid før arrangørerne melder sig.
+#### Sponsorater
+2-3 virksomheder er en fin mængde når hver har 20-30 min.
+I 2018 var der 15 min. mellem hver virksomhed, hvilket viste sig at være for lidt, da det er fedt at kunne snakke med virksomhederne efter deres oplæg.
+Koordiner evt. snack eller andet som virksomhederne har med. Folk spiser sig mætte i snacks og spiser så ikke aftensmad, hvilket ikke er hensigtsmæssigt.
+
+Sponsorater i 2018:
+Danske Bank - 10.000
+Accenture - 6.000
+IT-minsds - 3.500
+
+
 
 SKABELON TIL TILMELDINGSLISTE: https://docs.google.com/spreadsheets/d/1BdDOuKhTTA1tIXU_hpaWhHhK6b4BvJjsAzIQo6JIkyI/
 
