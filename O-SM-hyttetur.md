@@ -14,6 +14,8 @@ Punkter det er godt for styregruppen at få på plads så hurtigt som muligt:
  * Tilmelding
  * Hytte
 
+SKABELON TIL TILMELDINGSLISTE: https://docs.google.com/spreadsheets/d/1BdDOuKhTTA1tIXU_hpaWhHhK6b4BvJjsAzIQo6JIkyI/
+
 
 #### Booking af hytte
 Tidligere er nedenstående lokaler benyttet. Skemaet beskriver pros og cons ved alle de forskellige lokationer og prøver at give et overblik over, hvad der er det bedste valg.
@@ -21,11 +23,12 @@ Tidligere er nedenstående lokaler benyttet. Skemaet beskriver pros og cons ved 
 | Sted         | Kapacitet    | Pros           |  Cons                                   | Rangering (1-5) |
 |--------------|--------------|----------------|-----------------------------------------|-----------------|
 | Klintehytten | 75 max, 65 anb. | En dejlig hytte. | Nogle dårlige senge, dårlig køkken |      3½         |
-| Sommerlejren | 48 + 12 + 4   | Fedt udeareal(multibane), sød hyttefar, naboer ikke så stort problem | Man sidder ret tæt i spisesalen. Ikke så stor kapacitet. | 4½ |
+| Sommerlejren | 48 + 12 + 4   | Fedt udeareal(multibane), sød hyttefar, naboer ikke så stort problem, godt køkken | Man sidder ret tæt i spisesalen. Ikke så stor kapacitet. Lidt lille ovn. | 4½ |
 ||||||
 
 Husk at booke i god tid!!!
-For sen booking førte til at weekenden før Mat1 var den eneste ledige til hytteturen '18, og dette gjorde at mange ikke kunne deltage.
+For sen booking førte til at weekenden før Mat1 var den eneste ledige til hytteturen '18, og dette gjorde at mange ikke kunne deltage. 😢
+
 Dette er dog ikke altid arrangørgruppens ansvar, da det kan gøres før arrangørerne melder sig.
 
 
@@ -43,14 +46,16 @@ Vi har haft problemer med at folk meldte sig på tilmeldings excelarket, men sen
 I 2018 var der 15 min. mellem hver virksomhed, hvilket viste sig at være for lidt, da det er fedt at kunne snakke med virksomhederne efter deres oplæg.
 Koordiner evt. snack eller andet som virksomhederne har med. Folk spiser sig mætte i snacks og spiser så ikke aftensmad, hvilket ikke er hensigtsmæssigt.
 
-Sponsorater i 2018:
+##### Sponsorater i 2018:
 Danske Bank - 10.000
+
 Accenture - 6.000
-IT-minsds - 3.500
+
+
+IT-minds - 3.500
 
 
 
-SKABELON TIL TILMELDINGSLISTE: https://docs.google.com/spreadsheets/d/1BdDOuKhTTA1tIXU_hpaWhHhK6b4BvJjsAzIQo6JIkyI/
 
 ### Drejebøger
 * [2018](https://drive.google.com/file/d/1DoxmMTvWFE7UJbIE39w8QE3dnAecFSgK/view?usp=sharing)
