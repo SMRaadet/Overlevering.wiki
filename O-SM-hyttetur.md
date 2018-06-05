@@ -33,16 +33,20 @@ Lav en poster á la den fra 2016: https://docs.google.com/document/d/1yq_DENbG66
 Vi har haft problemer med at folk meldte sig på tilmeldings excelarket, men sent fandt ud af at de ikke alligevel ville med, så sørg for at folk betaler hurtigt og lav en venteliste.
 
 Husk at booke uden for Mat1 projekt, da mange ikke kan tage med pga. det.
+Så husk at booke i god tid, da for sen booking førte til at weekenden før Mat1 var den eneste ledige til hytteturen '18
+ - Dette er dog ikke altid arrangørgruppens ansvar, da det kan gøres lang tid før arrangørerne melder sig.
 
 SKABELON TIL TILMELDINGSLISTE: https://docs.google.com/spreadsheets/d/1BdDOuKhTTA1tIXU_hpaWhHhK6b4BvJjsAzIQo6JIkyI/
 
 ### Drejebøger
+* [2018](https://drive.google.com/file/d/1DoxmMTvWFE7UJbIE39w8QE3dnAecFSgK/view?usp=sharing)
 * 2017 ?
 * [2016](https://docs.google.com/document/d/1yq_DENbG66gAMNMSpIuEr0patloJpDMi8qODfUCIJXE/)
 
 
 ### Økonomi
 #### Budget 
+* [2018](https://docs.google.com/spreadsheets/d/1AJPm4cfB24-88dLW8AbaxY596vAMtpi1NWvPb76iwkw)
 * 2017
 * [2016](https://docs.google.com/spreadsheets/d/1cItDGFlfyqbK_Tz5ikthRSLwCn4XMdLUcdeHP89EHdA/)
 * [2014](https://docs.google.com/spreadsheets/d/1xWKZqWa2l3DnqnLhLb8GQDLpjtRRzqNTxpO-5IVrwQ0/)
