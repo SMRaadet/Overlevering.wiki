@@ -21,7 +21,7 @@ Tidligere er nedenstående lokaler benyttet. Skemaet beskriver pros og cons ved 
 | Sted         | Kapacitet    | Pros           |  Cons                                   | Rangering (1-5) |
 |--------------|--------------|----------------|-----------------------------------------|-----------------|
 | Klintehytten | 75 max, 65 anb. | En dejlig hytte. | Nogle dårlige senge, dårlig køkken |      3½         |
-|              |              |      |      |                 |
+| Sommerlejren | 48 + 12 + 4   | Fedt udeareal(multibane), sød hyttefar, naboer ikke stort problem |      |                 |
 
 #### Arbejde på turen
  * En rigtig nem tur at _winge_
@@ -34,7 +34,7 @@ Vi har haft problemer med at folk meldte sig på tilmeldings excelarket, men sen
 
 Husk at booke uden for Mat1 projekt, da mange ikke kan tage med pga. det.
 Så husk at booke i god tid, da for sen booking førte til at weekenden før Mat1 var den eneste ledige til hytteturen '18
- - Dette er dog ikke altid arrangørgruppens ansvar, da det kan gøres lang tid før arrangørerne melder sig.
+Dette er dog ikke altid arrangørgruppens ansvar, da det kan gøres lang tid før arrangørerne melder sig.
 
 SKABELON TIL TILMELDINGSLISTE: https://docs.google.com/spreadsheets/d/1BdDOuKhTTA1tIXU_hpaWhHhK6b4BvJjsAzIQo6JIkyI/
 
