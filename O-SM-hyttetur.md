@@ -21,7 +21,7 @@ Tidligere er nedenstående lokaler benyttet. Skemaet beskriver pros og cons ved 
 | Sted         | Kapacitet    | Pros           |  Cons                                   | Rangering (1-5) |
 |--------------|--------------|----------------|-----------------------------------------|-----------------|
 | Klintehytten | 75 max, 65 anb. | En dejlig hytte. | Nogle dårlige senge, dårlig køkken |      3½         |
-| Sommerlejren | 48 + 12 + 4   | Fedt udeareal(multibane), sød hyttefar, naboer ikke stort problem |      |                 |
+| Sommerlejren | 48 + 12 + 4   | Fedt udeareal(multibane), sød hyttefar, naboer ikke så stort problem | Man sidder ret tæt i spisesalen. Ikke så stor kapacitet. | 4½ |
 
 #### Arbejde på turen
  * En rigtig nem tur at _winge_
