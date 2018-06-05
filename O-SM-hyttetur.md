@@ -41,6 +41,8 @@ Lav en poster á la den fra 2016: https://docs.google.com/document/d/1yq_DENbG66
 
 Vi har haft problemer med at folk meldte sig på tilmeldings excelarket, men sent fandt ud af at de ikke alligevel ville med, så sørg for at folk betaler hurtigt og lav en venteliste.
 
+Kig på tidligere års priser og ring til busselskaber efter tilbud - dette gav os en super god pris i 2018
+
 #### Sponsorater
 2-3 virksomheder er en fin mængde når hver har 20-30 min.
 I 2018 var der 15 min. mellem hver virksomhed, hvilket viste sig at være for lidt, da det er fedt at kunne snakke med virksomhederne efter deres oplæg.
