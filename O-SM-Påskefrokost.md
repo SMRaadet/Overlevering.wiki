@@ -1,22 +1,23 @@
 |**Hurtige facts**         |      |
 |--------------------------|------| 
 | Størrelse på styregruppe | x personer|
-| Tidspunkt for event      | <angiv måned>|
-| Anbefalede lokaler       | <angiv navn> |
+| Tidspunkt for event      | Omkring påske |
+| Anbefalede lokaler       | Læsesalen |
 | Varighed                 | <angiv ca. tidsrum> |
 
 ### Kort beskrivelse 
-<beskriv eventet overordnet>
+Påskefrokost for S/M rådet
 
 #### Planlægning i styregruppen
 Punkter det er godt for styregruppen at få på plads så hurtigt som muligt:
+* Tilmelding
 
 #### Booking af lokaler
 Tidligere er nedenstående lokaler benyttet. Skemaet beskriver pros og cons ved alle de forskellige lokationer og prøver at give et overblik over, hvad der er det bedste valg.
 
 | Sted |Kapacitet | Pros | Cons | Rangering (1-5) |
 |------|----------|------|------|-----------------|
-|      |          |      |      |                 |
+| Læsesalen | | God plads, nemt med PF-køkkenet |      |                 |
 |      |          |      |      |                 |
 
 #### Arbejde på dagen
