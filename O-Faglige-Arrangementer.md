@@ -1,3 +1,5 @@
+<div style="text-align:center"><img src ="https://www.twente.com/wp-content/uploads/2015/10/events-1024x330.jpg"/></div>
+
 **Spørgsmål du får svar på her:**
 * Generelt omkring faglige arrangementer
 * Hvem skal kontaktes ifm. et arrangement?
