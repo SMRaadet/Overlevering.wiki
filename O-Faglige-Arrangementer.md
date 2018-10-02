@@ -1,5 +1,4 @@
-## Faglige arrangementer
-Spørgsmål du får svar på her:
+**Spørgsmål du får svar på her:**
 * Generelt omkring faglige arrangementer
 * Hvem skal kontaktes ifm. et arrangement?
 * Hvordan booker jeg lokaler?
