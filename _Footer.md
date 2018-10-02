@@ -1,1 +1,1 @@
-Studierådet for Softwareteknologi og Matematik og Teknologi - S/M Rådet - 2017
+Studierådet for Softwareteknologi og Matematik og Teknologi - S/M Rådet - 2018
