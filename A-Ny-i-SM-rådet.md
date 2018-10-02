@@ -1,5 +1,5 @@
 ## Hvem er S/M-rådet?
-S/M-rådet er studierådet for de studerende der læser Softwareteknologi eller Matematik og Teknologi på Danmarks Tekniske Univeristet, DTU. Studierådet står i stor udbredning for både faglige og sociale arrangementer for de studerende, men er også aktive i studenterforeningens forskellige udvalg som favner fra socialt, til fagligt og studenterpolitisk.
+S/M-rådet er studierådet for de studerende der læser Softwareteknologi eller Matematik og Teknologi på Danmarks Tekniske Universitet, DTU, samt (fornyligt) Kunstig Intelligens og Data Science. Studierådet står i stor udbredning for både faglige og sociale arrangementer for de studerende, men er også aktive i studenterforeningens forskellige udvalg som favner fra socialt, til fagligt og studenterpolitisk.
 
 ### Ansvarsposter i et studieråd
 
