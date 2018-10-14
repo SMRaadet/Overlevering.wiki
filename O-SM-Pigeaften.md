@@ -57,7 +57,9 @@ Tidligere er nedenstående lokaler benyttet. Skemaet beskriver pros og cons ved 
 | Osten | 150      | Maser af plads| Mørkt og dystert, dårlige faciliteter til at lave mad etc. | 2 |
 | Andelskollegiet | 35 |   | Todelt i et øvre og nedre plan, kan splitte festen lidt og giver mindre plads | 3|
 | Willy's vandhul | 50 | Har både projektor, bar, anlæg og service. Rigtig godt lokale til denne størrelse event! |  | 4 |
+
 *For alle disse lokaler gælder det, at man skal kende nogen der bor på kollegiet, for at kunne leje dem!*
+
 #### Arbejde på dagen
 * Klargøring af bar/taler/indslag
 * Opsætning og dækning af borde
@@ -66,7 +68,7 @@ Tidligere er nedenstående lokaler benyttet. Skemaet beskriver pros og cons ved 
 * Det er en god idé, hvis arrangørene har fri tidligere end kl. 17, hvis arrangementet afholdes i en ugedag.
 
 #### Tips og tricks siden sidst
-<mangler indhold>
+Ideer til velkomstlege [Idespejd](http://www.idespejd.dk/icebreakers-og-ryst-sammen-aktiviteter)
 
 ### Økonomi
 *Her må I gerne linke til en PDF-fil af de endelige resultater.*
