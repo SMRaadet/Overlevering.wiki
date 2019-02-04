@@ -36,6 +36,8 @@ Det her er bare én måde at gøre det på.
 4. Kig evt. også på personevalueringerne (skema B), og skriv igen kursusnummeret ned.
 5. Åben `X.pdf`, og læs evalueringerne. Kig især på folks kommentarer.
 
+*Med muligheden for at sammenligne de enkelte kurser med tidligere år (muligt siden 2018) er sammenligning generelt blevet nemmere*
+
 Husk at **tage noter** til dette! Når der skal diskuteres kursusevalueringer, så virker det meget bedre at kunne basere sig i, hvad folk har skrevet. Og **skriv nummeret og navnet** ned på kurset. VIP'erne arbejder kun i kursusnumre, og det kan være svært at matche deres diskussioner med egene noter uden.
 
 ### Hvordan læser man en kursusevaluering
@@ -72,16 +74,24 @@ Det kan være svært at vurdere det faglige indhold af disse, også for VIP, men
 * Passer læringsmålene med indholdet?
 
 ## Næstformand
-Som næstformand er der nogle ekstra ting man kan/skal gøre. De tager ikke meget ekstra tid overhovedet, men man skal husk at de er en del af det.
+Som næstformand er der nogle ekstra ting man kan/skal gøre. De tager ikke meget ekstra tid, men man skal huske at de er en del af ens ansvarsområde.
+
 ### Institutstudienævnsformandskabsmøder 
 Ja, det er i ét ord! Det er møder med alle ISN formænd og næstformænd, samt de to dekaner, og nogle fra AUS. Her diskuteres der mere bredt om alle kurser og uddannelser på DTU. Formatet er ofte, at nogle holder et oplæg, og derefter er der en åben diskussion, hvor alle kan komme med kommentarer. Det er ofte her de store nyheder præsenteres, så vær vågen! 
 
-Til sidst: **dekanerne vil gerne have studenterinput**, så hvis det er relevant, så koordiner med de andre næstformænd om et oplæg. Evt. kan man også foreslå et emne til diskussion. Snak evt. også med relevant folk i resten af PF's udvalg.
+Til sidst: **dekanerne vil gerne have studenterinput**, så hvis det er relevant, så koordinér med de andre næstformænd om et oplæg. Evt. kan man også foreslå et emne til diskussion. Snak evt. også med relevant folk i resten af PF's udvalg.
 
 ### Formøder
-Formøder er hvor studentremedlemmerne i ISN mødes før det "rigtige" møde, og diskuterer indbyrdes. Det kan især være relevant inden der skal gennemgås kursusevalueringer, så man er enige om, hvilke kurser der skal diskuteres, og hvad man hver især bed mærke i. Det kan også være gavnligt hvis man vil bringe en større ting op, så man kan have en "samlet front" mod VIP'erne. Det kan gøre det lettere at få noget igennem.
+Formøder er hvor studentermedlemmerne i ISN mødes før det "rigtige" møde, og diskuterer indbyrdes. Det kan især være relevant inden der skal gennemgås kursusevalueringer, så man er enige om, hvilke kurser der skal diskuteres, og hvad man hver især bed mærke i. Det kan også være gavnligt hvis man vil bringe en større ting op, så man kan have en "samlet front" mod VIP'erne. Det kan gøre det lettere at få noget igennem. *Aftal dette internt og sørg for at have grupper (Facebook, Inside e. lign.) der muliggør kommunikation mellem studenterrepræsentanterne!*
 
 Teknisk set kan alle indkalde til formøde, men det vil ofte være næstformanden som tager initiativet til. Formøder er rigtig gode, så gør det så meget som muligt, men hver i god tid!
+
+### Dispensationsansøgninger
+Som næstformand er man, sammen med en udvalgt VIP'er, ansvarlig for at gennemlæse godkende/afslå ansøgninger om dispensation ifm. større skriftlige opgaver (bachelor/master thesis). Dette sker ved at de næstformand og VIP'er får tilsendt dispensationerne over mail og derefter tager stilling til hvorvidt man er enige i at den enkelte sag kvalificeret til en udsættelse (maks. 3 uger). I vurderingen af den enkelte sag lægges der stor vægt på omstændighederne. Hvis ansøgningen ikke tager grundlag i hændelser som ved projektets start ikke kunne være forudsagt bliver det som oftest ikke godkendt. Derudover skal der i de fleste tilfælde foreligge en godkendelse og tilhørende kommentar fra den studerendes vejleder som bakker op om udsættelsen. De fleste ansøgninger kommer, uden overraskelse, i løbet af sommeren (maj/juni) eller i vinteren (december/januar). I 2018/2019 blev følgende antal ansøgninger indberettet:
+
+![Antal dispensationsansøgninger 2018-2019](https://github.com/SMRaadet/Overlevering/blob/master/ISN/disp.PNG)
+
+*Tilføj gerne data [her](https://github.com/SMRaadet/Overlevering/blob/master/ISN/ansogninger.xlsx)*
 
 ### Kontakt udefra
 Da man er næstformand er man også den "naturlige" person at kontakte, hvis man vil have fat i en studerende i ISN Compute. Det kan ske en gang imellem, og kan være en rigtig god kilde til ting man tage op til møder.
