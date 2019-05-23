@@ -4,7 +4,7 @@
 |--------------------------|--------------| 
 | Størrelse på styregruppe | 3-5 personer |
 | Tidspunkt for event      | Inden S/M-julefrokost, gerne i november|
-| Anbefalede lokaler       | Willy's vandhuld (WDK), Festlokaler på Andelskollegiet |
+| Anbefalede lokaler       | Willy's vandhuld (WDK), Festlokaler på Andelskollegiet, Saxen, Osten |
 | Varighed                 | 17:30-22:00, ca. 5 timer |
 
 ## Kort beskrivelse
@@ -28,7 +28,6 @@ En aften kunne se ud som følger:
 
 ## Overlevering
 ### Forberedelser
-
 #### Planlægning i styregruppen
 Punkter det er godt for styregruppen at få på plads så hurtigt som muligt:
 * Sted
@@ -43,6 +42,19 @@ Punkter det er godt for styregruppen at få på plads så hurtigt som muligt:
 #### Hvervning af kokkehold
 I 2016 blev der lavet et Google Forms ansøgningsskema. Dette fungerede rigtig godt. Det kræver dog at man er ude i god tid, da det tager tid at udforme, holde ansøgningen åben og vælge kokkene.
 
+Erfaringer fra 2018:
+Beslut tidligt hvor mange i vil have med.
+Tal om hvor fulde i synes drengene må blive, da dette har været et problem.
+Fastsæt antal afhængig af lokation:
+I Osten hvor køkkenet og baren er lige ved siden af hinanden er 7 fint, men i Saxen hvor man skal løbe til og fra et køkken længere væk, er det en god idé at have nogle flere med. Her kan nogle måske være mere kokke og nogle mere tjenere/bartendere. (Eller forskellige har ansvar for forskelluge retter)
+
+Snak om hvordan man vælger hvis der er for mange. Der er tradition for at rådet har førsteret, men på denne måde kommer der ikke så mange/nogen russere med. - snak evt med rådet om deres holdning.
+
+Informér drengene tidligt så de har tid til planlægning - og følg op undervejs.
+
+Fastsæt fast tidspunkt for servering af forret og giv dette til drengene i god tid (senest om morgenen).
+
+
 ##### Gode råd fra kokkeholdet
 Pigerne spiste meget og hurtigt. Vi lavede hokkaidosuppe til forret, sushi og rispapirruller til hovedret og kage/muffins til dessert - det var meget lækkert, men tog lang tid (startede ca kl 14).
 
@@ -52,11 +64,14 @@ Køleskabet i Willy's vandhuld nåede ikke at fryse alle isterninger, så lav ge
 #### Booking af lokaler
 Tidligere er nedenstående lokaler benyttet. Skemaet beskriver pros og cons ved alle de forskellige lokationer og prøver at give et overblik over, hvad der er det bedste valg.
 
+Book gerne ret tidligt for at få et godt lokale og en god dato - gerne en med en fest man kan tage til efter.
+
 | Sted |Kapacitet | Pros | Cons | Rangering (1-5) |
 |------|----------|------|------|-----------------|
 | Osten | 150      | Maser af plads| Mørkt og dystert, dårlige faciliteter til at lave mad etc. | 2 |
 | Andelskollegiet | 35 |   | Todelt i et øvre og nedre plan, kan splitte festen lidt og giver mindre plads | 3|
 | Willy's vandhul | 50 | Har både projektor, bar, anlæg og service. Rigtig godt lokale til denne størrelse event! |  | 4 |
+| Saxen | 60 - ved mere end ca 50 skal der dog rykkes lidt mere rundt på borde/sofaer. | Fed lokaleopdeling - spiseområde og hyggeområde, uden at det ligger for adskildt. Man kan sælge eget alkohol. | Køkkenet | 4 |
 
 *For alle disse lokaler gælder det, at man skal kende nogen der bor på kollegiet, for at kunne leje dem!*
 
@@ -69,6 +84,13 @@ Tidligere er nedenstående lokaler benyttet. Skemaet beskriver pros og cons ved 
 
 #### Tips og tricks siden sidst
 Ideer til velkomstlege [Idespejd](http://www.idespejd.dk/icebreakers-og-ryst-sammen-aktiviteter)
+
+#### Andet:
+Luk tilmeldingen tidligere, så man har et endeligt budget.
+
+Et tema kan være fedt i forhold til oppyntning, men det er ikke alle der synes udklædning er så nice, og det er sjældent man har mulighed for bare at dresse up til fest på DTU uden udklædning.
+
+Hvis man er mere end 5, er det en god idé at lave en tydelig opdeling af ansvar tidligt. F.eks. kunne nogle tage mere ansvar på aftenen hvis de ikke har haft så meget tid før/der ikke er nok ansvarsposter. 
 
 ### Økonomi
 *Her må I gerne linke til en PDF-fil af de endelige resultater.*
