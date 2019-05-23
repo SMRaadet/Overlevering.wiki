@@ -42,7 +42,7 @@ Punkter det er godt for styregruppen at få på plads så hurtigt som muligt:
 #### Hvervning af kokkehold
 I 2016 blev der lavet et Google Forms ansøgningsskema. Dette fungerede rigtig godt. Det kræver dog at man er ude i god tid, da det tager tid at udforme, holde ansøgningen åben og vælge kokkene.
 
-Erfaringer fra 2018:
+##### Erfaringer fra 2018:
 Beslut tidligt hvor mange i vil have med.
 Tal om hvor fulde i synes drengene må blive, da dette har været et problem.
 Fastsæt antal afhængig af lokation:
