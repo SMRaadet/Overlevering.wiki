@@ -64,7 +64,7 @@ IT-minds - 4.000
 
 
 ### Drejebøger
-* [[2019]](https://www.overleaf.com/5848277723rhkyckdpbjfh) 
+* [2019](https://www.overleaf.com/5848277723rhkyckdpbjfh) 
 * [2018](https://drive.google.com/file/d/1DoxmMTvWFE7UJbIE39w8QE3dnAecFSgK/view?usp=sharing)
 * 2017 ?
 * [2016](https://docs.google.com/document/d/1yq_DENbG66gAMNMSpIuEr0patloJpDMi8qODfUCIJXE/)
