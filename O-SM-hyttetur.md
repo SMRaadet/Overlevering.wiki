@@ -24,7 +24,7 @@ Tidligere er nedenstående lokaler benyttet. Skemaet beskriver pros og cons ved 
 |--------------|--------------|----------------|-----------------------------------------|-----------------|
 | Klintehytten | 75 max, 65 anb. | En dejlig hytte. | Nogle dårlige senge, dårlig køkken |      3½         |
 | Sommerlejren | 48 + 12 + 4   | Fedt udeareal(multibane), sød hyttefar, naboer ikke så stort problem, godt køkken | Man sidder ret tæt i spisesalen. Ikke så stor kapacitet. Lidt lille ovn. | 4½ |
-| Polarhytten| 60 | tæt på DTU, stor festsal/spisesal, døgnåben netto (kan købe gær kl 2 om natten, Hems | Nabo meget tæt, ikke det bedste udendørsområde, hems | 2,5 |
+| Polarhytten| 60 | tæt på DTU, stor festsal/spisesal, døgnåben netto (kan købe gær kl 2 om natten), Hems | Nabo meget tæt, ikke det bedste udendørsområde, hems | 2½  |
 
 Husk at booke i god tid!!!
 For sen booking førte til at weekenden før Mat1 var den eneste ledige til hytteturen '18, og dette gjorde at mange ikke kunne deltage. 😢
