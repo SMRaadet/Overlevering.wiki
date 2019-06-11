@@ -24,7 +24,7 @@ Tidligere er nedenstående lokaler benyttet. Skemaet beskriver pros og cons ved 
 |--------------|--------------|----------------|-----------------------------------------|-----------------|
 | Klintehytten | 75 max, 65 anb. | En dejlig hytte. | Nogle dårlige senge, dårlig køkken |      3½         |
 | Sommerlejren | 48 + 12 + 4   | Fedt udeareal(multibane), sød hyttefar, naboer ikke så stort problem, godt køkken | Man sidder ret tæt i spisesalen. Ikke så stor kapacitet. Lidt lille ovn. | 4½ |
-||||||
+| Polarhytten| 60 | tæt på DTU, stor festsal/spisesal, døgnåben netto (kan købe gær kl 2 om natten, Hems | Nabo meget tæt, ikke det bedste udendørsområde, hems | 2,5 |
 
 Husk at booke i god tid!!!
 For sen booking førte til at weekenden før Mat1 var den eneste ledige til hytteturen '18, og dette gjorde at mange ikke kunne deltage. 😢
@@ -42,6 +42,9 @@ Lav en poster á la den fra 2016: https://docs.google.com/document/d/1yq_DENbG66
 Vi har haft problemer med at folk meldte sig på tilmeldings excelarket, men sent fandt ud af at de ikke alligevel ville med, så sørg for at folk betaler hurtigt og lav en venteliste.
 
 Kig på tidligere års priser og ring til busselskaber efter tilbud - dette gav os en super god pris i 2018
+
+##### 2019 #####
+El forbrug i polarhytten 200 kWh
 
 #### Sponsorater
 2-3 virksomheder er en fin mængde når hver har 20-30 min.
