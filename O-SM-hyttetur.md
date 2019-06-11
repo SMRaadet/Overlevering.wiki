@@ -77,6 +77,6 @@ IT-minds - 4.000
 * [2016](https://docs.google.com/spreadsheets/d/1cItDGFlfyqbK_Tz5ikthRSLwCn4XMdLUcdeHP89EHdA/)
 * [2014](https://docs.google.com/spreadsheets/d/1xWKZqWa2l3DnqnLhLb8GQDLpjtRRzqNTxpO-5IVrwQ0/)
 #### Regnskab 
-* 2019  (https://docs.google.com/spreadsheets/d/12pP8i6RbJDnEXjBpMGJqROHAMpscw2LBSgsHTuULuIM/edit#gid=0)
+* [2019](https://docs.google.com/spreadsheets/d/12pP8i6RbJDnEXjBpMGJqROHAMpscw2LBSgsHTuULuIM/edit#gid=0)
 * 2017
 * 2016
