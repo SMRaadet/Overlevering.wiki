@@ -64,7 +64,7 @@ IT-minds - 4.000
 
 
 ### Drejebøger
-* [2019] (https://www.overleaf.com/5848277723rhkyckdpbjfh)
+* [[2019]](https://www.overleaf.com/5848277723rhkyckdpbjfh) 
 * [2018](https://drive.google.com/file/d/1DoxmMTvWFE7UJbIE39w8QE3dnAecFSgK/view?usp=sharing)
 * 2017 ?
 * [2016](https://docs.google.com/document/d/1yq_DENbG66gAMNMSpIuEr0patloJpDMi8qODfUCIJXE/)
@@ -77,6 +77,6 @@ IT-minds - 4.000
 * [2016](https://docs.google.com/spreadsheets/d/1cItDGFlfyqbK_Tz5ikthRSLwCn4XMdLUcdeHP89EHdA/)
 * [2014](https://docs.google.com/spreadsheets/d/1xWKZqWa2l3DnqnLhLb8GQDLpjtRRzqNTxpO-5IVrwQ0/)
 #### Regnskab 
-* 2019 (https://docs.google.com/spreadsheets/d/12pP8i6RbJDnEXjBpMGJqROHAMpscw2LBSgsHTuULuIM/edit#gid=0)
+* 2019  (https://docs.google.com/spreadsheets/d/12pP8i6RbJDnEXjBpMGJqROHAMpscw2LBSgsHTuULuIM/edit#gid=0)
 * 2017
 * 2016
