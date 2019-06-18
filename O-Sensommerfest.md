@@ -1,16 +1,18 @@
-|**Hurtige facts**         |      |
-|--------------------------|------| 
-| Størrelse på styregruppe | x personer |
+|**Hurtige facts**         |            |
+|--------------------------|------------| 
+| Størrelse på styregruppe | 5 personer |
 | Tidspunkt for event      | Primo juni |
-| Anbefalede lokaler       | <angiv navn> |
+| Anbefalede telt          | ?  |
 | Varighed                 | <angiv ca. tidsrum> |
 
 ### Kort beskrivelse 
-<beskriv eventet overordnet>
+Sensommerfesten er den største fest for nystartende studerende.
 
 #### Planlægning i styregruppen
+I god tid. Skriv noget mere her.
 
 #### Teltmakkere 
+Ikke ElitØ
 
 #### Arbejde og hjælp på dagen
 * Beskriv hvad der skal ske på dagen
@@ -20,11 +22,7 @@
 
 ### Økonomi
 #### Budget 
-* 2016
-* 2015
-* 2014
+* [2019](https://docs.google.com/spreadsheets/d/1SawpN0lYj8TG2iTm1K3zBx7uKqJKPJbxYCY1wE69124/edit#gid=0)
 
 #### Regnskab 
-* 2016
-* 2015
-* 2014
+* 2019
