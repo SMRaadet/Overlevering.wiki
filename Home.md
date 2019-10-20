@@ -1,4 +1,4 @@
-# Velkommen til S/M-rådets overleveringswiki!
+# Velkommen til S/M-KID rådets overleveringswiki!
 
 <img src="https://github.com/SMRaadet/Overlevering/blob/master/SM%20logo.jpg" width="500" height="350" />
 
