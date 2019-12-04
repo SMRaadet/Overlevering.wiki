@@ -41,6 +41,8 @@ Tidligere er nedenstående lokaler benyttet. Skemaet beskriver pros og cons ved 
 * Fortæl gamle røvhuller at de skal holde deres kæft ;)
 * Sæt gebyr på glassene så de bliver genbrugt (vi brugte 500 fadølsglas og 520 drinksglas, 250 bombeglas, 300 shotglas i '19 (bombeglas og shotglas kan nok ikke genbruges)).
 * Sæt begrænsning på hvor mange øl man kan få af Netcompany af gangen.
+* Man kan sagtens afholde et juleklippeklistre event inden således at der kommer julepynt til julefrokosten, men også bare som et hyggeligt event.
+* 35 flasker honningsyp burde være passende. Hvis tid og lyst lav også kryddersnaps. PUT IKKE GULD I, DET KAN IKKE HOLDE SIG!
 
 #### Problemer
 I 2019 havde vi følgende problemer:
