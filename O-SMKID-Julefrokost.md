@@ -45,6 +45,7 @@ Tidligere er nedenstående lokaler benyttet. Skemaet beskriver pros og cons ved 
 * 35 flasker honningsyp burde være passende. Hvis tid og lyst lav også kryddersnaps. PUT IKKE GULD I, DET KAN IKKE HOLDE SIG!
 * Få flere til at hjælpe med rengøring, og husk frivillig pleje f.eks. med drinksbilleter eller lign.
 * Hvis man har PF-køkkenet så sørg for elevatorkort.
+* Hvis man opbevarer noget på Kampsax sørg for at have en bil eller vogn til at flytte det.
 
 #### Problemer
 I 2019 havde vi følgende problemer:
