@@ -40,6 +40,7 @@ Tidligere er nedenstående lokaler benyttet. Skemaet beskriver pros og cons ved 
 * Hav en klar tidsplan (sæt mere end en time af til at spise).
 * Fortæl gamle røvhuller at de skal holde deres kæft ;)
 * Sæt gebyr på glassene så de bliver genbrugt (vi brugte 500 fadølsglas og 520 drinksglas, 250 bombeglas, 300 shotglas i '19 (bombeglas og shotglas kan nok ikke genbruges)).
+* Sæt begrænsning på hvor mange øl man kan få af Netcompany af gangen.
 
 #### Problemer
 I 2019 havde vi følgende problemer:
