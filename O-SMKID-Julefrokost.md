@@ -39,6 +39,7 @@ Tidligere er nedenstående lokaler benyttet. Skemaet beskriver pros og cons ved 
 * Forventningsafstem mellem alle arrangørerne inden eventet. Især ift. alkoholindtag, duelighed, rengøringen, om folk udefra må komme ind, om det skal ligge en fredag eller lørdag (vi lagde det lørdag i '19 og fik ikke udsolgt, muligvis en korrelation). 
 * Hav en klar tidsplan (sæt mere end en time af til at spise).
 * Fortæl gamle røvhuller at de skal holde deres kæft ;)
+* Sæt gebyr på glassene så de bliver genbrugt (vi brugte 500 fadølsglas og 520 drinksglas, 250 bombeglas, 300 shotglas i '19 (bombeglas og shotglas kan nok ikke genbruges)).
 
 #### Problemer
 I 2019 havde vi følgende problemer:
