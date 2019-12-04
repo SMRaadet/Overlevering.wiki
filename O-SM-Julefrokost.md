@@ -1,12 +1,12 @@
 | Hurtige facts            |      |
 |--------------------------|------| 
 | Størrelse på styregruppe | 8-11 personer|
-| Tidspunkt for event      | December (eller sen november) |
-| Anbefalede lokaler       | Læsesalen (+ S-hus) |
-| Varighed                 | 18:00 - 02:00 |
+| Tidspunkt for event      | Midt eller sent i november |
+| Anbefalede lokaler       | Hegnet? Læsesalen (+ S-hus) |
+| Varighed                 | 15:00 - 00:00 |
 
 ### Kort beskrivelse 
-S/M Julefrokost er det største event for (alle) S/M'ere. Julefrosten er en fest bestående af en stor julemenu efterfulgt af mulighed for dans. Under hele seancen er der salg af øl og snaps, samt sodavand og drinks. Der er som regel et tema som oppyntningen tager udgangspunkt i, og som det er frivilligt at følge i form af påklædning. Undervejs vil der typisk være aktiviteter i form af quiz, lege eller andre fælles ting.
+S/M-KID Julefrokost er det største event for (alle) S/M-KID'ere. Julefrosten er en fest bestående af en stor julemenu efterfulgt af mulighed for dans. Under hele seancen er der salg af øl og snaps, samt sodavand og drinks. Der er som regel et tema som oppyntningen tager udgangspunkt i, og som det er frivilligt at følge i form af påklædning. Undervejs vil der typisk være aktiviteter i form af quiz, lege eller andre fælles ting.
 
 #### Planlægning i styregruppen
 Punkter det er godt for styregruppen at få på plads så hurtigt som muligt:
@@ -32,6 +32,12 @@ Tidligere er nedenstående lokaler benyttet. Skemaet beskriver pros og cons ved 
 #### Tips og tricks siden sidst
 * Brug Google Sheets til billetsalg, eller noget lige så smart, da der er rigtig mange deltagere.
 * Det er en rigtig god idé at bruge MobilePay til betaling i baren. Brug separat konto som står i 0 til at begynde med - det bliver noget rigtig rod med så stort total beløb på privat konto. Dette gør regnskabet let at lave.
+* Overvej om man skulle holde det i Hegnet i stedet for således at man muligvis kunne gøre rent dagen efter.
+* Det fungerer fint at holde det på en lørdag, gerne midt eller tidlig november således at det ikke ligger så tæt på eksamensperioden.
+* Overvej at holde det fra 15:00-00:00 i stedet for 18:00-02:00, hvis det afholdes på en lørdag således at det ikke bliver lige så trist at rydde op.
+* Øl og spiritus er billigt at købe fra S-huset.
+* Forventningsafstem mellem alle arrangørerne inden eventet. Især ift. alkoholindtag, duelighed, rengøringen, om folk udefra må komme ind, om det skal ligge en fredag eller lørdag (vi lagde det lørdag i '19 og fik ikke udsolgt, muligvis en korrelation). 
+* Hav en klar tidsplan (sæt mere end en time af til at spise).
 
 #### Problemer
 I 2019 havde vi følgende problemer:
