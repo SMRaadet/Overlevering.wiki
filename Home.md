@@ -1,7 +1,7 @@
 # Velkommen til S/M-KID rådets overleveringswiki!
 
 <img src="https://github.com/SMRaadet/Overlevering/blob/master/SM%20logo.jpg" width="500" height="350" />
-<img src="https://drive.google.com/thumbnail?id=1DC_7yCNHuXDfwaw0JuXyWmleWu-FSIvL" width="500" height="350" />
+<img src="https://i.imgur.com/g8rf0ZL.png" width="500" height="350" />
 
 **Quick-links**
 * [Dagsorden](https://drive.google.com/drive/folders/0B9Rd9WbhEP7qYnc1a1o3cnY3d2c)
