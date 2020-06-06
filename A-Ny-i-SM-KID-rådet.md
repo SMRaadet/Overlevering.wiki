@@ -1,5 +1,5 @@
 ## Hvem er S/M-KID rådet?
-S/M-KID rådet er studierådet for de studerende der læser Softwareteknologi, Matematik og Teknologi eller Kunstig Intelligens og Data Science på Danmarks Tekniske Universitet, DTU, samt tilhørende kandidatretninger. Studierådet står i stor udbredning for både faglige og sociale arrangementer for de studerende, men er også aktive i studenterforeningens forskellige udvalg som favner fra socialt, til fagligt og studenterpolitisk.
+S/M-KID rådet er studierådet for de studerende der læser Softwareteknologi, Matematik og Teknologi eller Kunstig Intelligens og Data på Danmarks Tekniske Universitet, DTU, samt tilhørende kandidatretninger. Studierådet står i stor udbredning for både faglige og sociale arrangementer for de studerende, men er også aktive i studenterforeningens forskellige udvalg som favner fra socialt, til fagligt og studenterpolitisk.
 
 ### Ansvarsposter i et studieråd
 
