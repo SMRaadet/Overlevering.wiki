@@ -21,7 +21,7 @@ S/M-KID rådet er studierådet for de studerende der læser Softwareteknologi, M
 | Januar     | [Visionsseminar](o-visionsseminar)     |   |
 | Februar    | Endeligt valg til alle PF's organer    |   |
 | Marts      | [Hyttetur](o-sm-hyttetur)              |   |
-|            | [S/M-KID Påskefrokost](o-sm-påskefrokost)  |   |
+|            | [S/M-KID påskefrokost](o-sm-påskefrokost)  |   |
 | April      | Evt. [S/M-ØLF](o-SMØLF)                |   |
 | Maj        | Årsfest                                |   |
 | Juni       | [Compute sommerfest](o-compute-sommerfest)   |  |
