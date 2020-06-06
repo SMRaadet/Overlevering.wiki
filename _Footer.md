@@ -1,1 +1,1 @@
-Studierådet for Softwareteknologi og Matematik og Teknologi - S/M Rådet - 2018
+Studierådet for Softwareteknologi, Matematik og Teknologi og Kunstig Intelligens og Data - S/M-KID Rådet - 2020
